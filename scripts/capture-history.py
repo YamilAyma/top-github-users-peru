@@ -9,6 +9,7 @@ import re
 import subprocess
 import tempfile
 from zoneinfo import ZoneInfo
+from user_normalizer import normalize_users
 from location_rules import recognized_cities
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -106,7 +107,7 @@ def source_snapshot(repo, now, refresh_base=None, seed=False):
         before = git(repo, 'show', f'{base}:cache/peru.json')
         if before == raw:
             return None, 'cache content did not change since the refresh checkpoint'
-    data = json.loads(raw)
+    data = normalize_users(json.loads(raw))
     if not isinstance(data, list) or not data:
         raise ValueError('Expected a nonempty cache list')
     rows = []
