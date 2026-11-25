@@ -9,6 +9,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 import math
 import subprocess
+from user_normalizer import normalize_users
 from location_rules import normalize, recognized_cities
 from evolution import build_history_views
 
@@ -344,7 +345,7 @@ def refresh_readme():
 
 
 def build():
-    users = json.loads((ROOT / 'cache/peru.json').read_text())
+    users = normalize_users(json.loads((ROOT / 'cache/peru.json').read_text()))
     config = json.loads((ROOT / 'config.json').read_text())
     location = next(item for item in config['locations'] if item['country'] == 'peru')
     labels = {'huanuco': 'Huánuco', 'junin': 'Junín', 'puerto-maldonado': 'Puerto Maldonado', 'cerro-de-pasco': 'Cerro de Pasco'}
