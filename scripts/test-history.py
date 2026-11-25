@@ -224,11 +224,13 @@ class ProvenanceTests(unittest.TestCase):
         scripts = self.repo / 'scripts'; scripts.mkdir()
         source = Path(__file__).with_name('capture-history.py')
         script = scripts / source.name; shutil.copyfile(source, script)
-        shutil.copyfile(source.with_name('location_rules.py'), scripts / 'location_rules.py')
+        for dependency in ('location_rules.py', 'user_normalizer.py'):
+            shutil.copyfile(source.with_name(dependency), scripts / dependency)
         self.write_cache(6)
         self.commit((datetime.now(timezone.utc) - timedelta(minutes=1)).isoformat())
         command = [sys.executable, str(script), '--refresh-base', self.first]
-        first = subprocess.run(command, text=True, capture_output=True, check=True)
+        first = subprocess.run(command, text=True, capture_output=True)
+        self.assertEqual(first.returncode, 0, first.stderr)
         self.assertIn('CAPTURED', first.stdout)
         root = self.repo / 'docs/history'
         before = {str(p): p.read_bytes() for p in root.rglob('*.json')}
