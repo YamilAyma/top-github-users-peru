@@ -5,7 +5,7 @@
 	<img align="right" width="200" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Flag_of_Peru.svg" alt="Peru">
 </a>
 
-The `public contributions` by users in Peru on `2026/11/25 4:13 AM UTC`. This list contains users from `Peru` and cities `Lima` `Arequipa` `Trujillo` `Chiclayo` `Piura` `Huancayo` `Cusco` `Iquitos` `Pucallpa` `Chimbote` `Tacna` `Juliaca` `Ica` `Cajamarca` `Sullana` `Ayacucho` `Tarapoto` `Puno` `Huacho` `Pisco` `Chachapoyas` `Huaraz` `Abancay` `Callao` `Huancavelica` `Huanuco` `Puerto-maldonado` `Moquegua` `Cerro-de-pasco` `Moyobamba` `Tumbes` `Talara` `Chincha` `Huaral`.
+The `public contributions` by users in Peru on `2026/11/25 4:41 AM UTC`. This list contains users from `Peru` and cities `Lima` `Arequipa` `Trujillo` `Chiclayo` `Piura` `Huancayo` `Cusco` `Iquitos` `Pucallpa` `Chimbote` `Tacna` `Juliaca` `Ica` `Cajamarca` `Sullana` `Ayacucho` `Tarapoto` `Puno` `Huacho` `Pisco` `Chachapoyas` `Huaraz` `Abancay` `Callao` `Huancavelica` `Huanuco` `Puerto-maldonado` `Moquegua` `Cerro-de-pasco` `Moyobamba` `Tumbes` `Talara` `Chincha` `Huaral`.
 
 There are `1 countries` and `34 cities` can be found [here](https://github.com/YamilAyma/top-github-users-peru).
 
@@ -117,7 +117,7 @@ There are `961 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>@risinghq </td>
 		<td>No Twitter Username</td>
 		<td>Lima, Perú</td>
-		<td>12269</td>
+		<td>12274</td>
 	</tr>
 	<tr>
 		<td>2</td>
@@ -130,7 +130,7 @@ There are `961 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Peru</td>
-		<td>9230</td>
+		<td>9236</td>
 	</tr>
 	<tr>
 		<td>3</td>
@@ -234,7 +234,7 @@ There are `961 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Peru, Colombia</td>
-		<td>5093</td>
+		<td>5095</td>
 	</tr>
 	<tr>
 		<td>11</td>
@@ -304,6 +304,19 @@ There are `961 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>16</td>
 		<td>
+			<a href="https://github.com/rody-huancas">
+				<img src="https://avatars.githubusercontent.com/u/119058766?s=72&u=fe820af8e2809314336377eeca03c27b0da5d47c&v=4" width="24" alt="Avatar of rody-huancas"> rody-huancas
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#rody-huancas">Copy rank badge</a><br/>
+			Rody Huancas
+		</td>
+		<td>Ntt Data Europe &<br/>Latam<br/></td>
+		<td><a href="https://twitter.com/rodyhuancas">rodyhuancas</a></td>
+		<td>Chiclayo, Perú</td>
+		<td>3241</td>
+	</tr>
+	<tr>
+		<td>17</td>
+		<td>
 			<a href="https://github.com/aalvaropc">
 				<img src="https://avatars.githubusercontent.com/u/110061249?s=72&u=fd3ea342b6730a1353c21dcee8d7a091f9eb043a&v=4" width="24" alt="Avatar of aalvaropc"> aalvaropc
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#aalvaropc">Copy rank badge</a><br/>
@@ -313,19 +326,6 @@ There are `961 users`  in Peru. You need at least `20 followers` to be on this l
 		<td><a href="https://twitter.com/alvar0px">alvar0px</a></td>
 		<td>Ica</td>
 		<td>3224</td>
-	</tr>
-	<tr>
-		<td>17</td>
-		<td>
-			<a href="https://github.com/rody-huancas">
-				<img src="https://avatars.githubusercontent.com/u/119058766?s=72&u=fe820af8e2809314336377eeca03c27b0da5d47c&v=4" width="24" alt="Avatar of rody-huancas"> rody-huancas
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#rody-huancas">Copy rank badge</a><br/>
-			Rody Huancas
-		</td>
-		<td>Ntt Data Europe &<br/>Latam<br/></td>
-		<td><a href="https://twitter.com/rodyhuancas">rodyhuancas</a></td>
-		<td>Chiclayo, Perú</td>
-		<td>3220</td>
 	</tr>
 	<tr>
 		<td>18</td>
@@ -533,7 +533,7 @@ There are `961 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Universidad Nacional Micaela Bastidas<br/>De<br/>Apurímac<br/></td>
 		<td><a href="https://twitter.com/CrisOliveraDev">CrisOliveraDev</a></td>
 		<td>Peru</td>
-		<td>1830</td>
+		<td>1836</td>
 	</tr>
 	<tr>
 		<td>34</td>
@@ -1066,7 +1066,7 @@ There are `961 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lima, Perú</td>
-		<td>772</td>
+		<td>773</td>
 	</tr>
 	<tr>
 		<td>75</td>
