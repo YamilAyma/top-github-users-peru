@@ -33,6 +33,22 @@ def read_snapshots(files, tier):
             for snapshot in json.loads(body)['snapshots']]
 
 
+class NormalizationTests(unittest.TestCase):
+    def test_identical_duplicate_preserves_original(self):
+        profile = {'login': 'Alice', 'publicContributions': 10, 'privateContributions': 2, 'followers': 5}
+        duplicate = {**profile, 'login': 'alice'}
+        data = [profile, duplicate]
+        with self.assertWarns(RuntimeWarning):
+            self.assertEqual(history.normalize_users(data), [profile])
+        self.assertEqual(len(data), 2)
+
+    def test_conflicting_or_invalid_duplicate_is_rejected(self):
+        profile = {'login': 'alice', 'publicContributions': 10, 'privateContributions': 2, 'followers': 5}
+        for changed in ({'followers': 6}, {'followers': True}, {'location': 'Lima'}):
+            with self.assertRaises(ValueError):
+                history.normalize_users([profile, {**profile, **changed}])
+
+
 class StorageTests(unittest.TestCase):
     def test_90_calendar_days_inclusive_and_durable_months_years(self):
         end = date(2027, 4, 1)
