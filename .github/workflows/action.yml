@@ -14,6 +14,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.head_ref }}
+          fetch-depth: 0
           token: ${{ secrets.CUSTOM_TOKEN }}
       - uses: actions/setup-node@v4
         with:
@@ -21,6 +22,39 @@ jobs:
       - name: Record history refresh checkpoint
         id: history_checkpoint
         run: printf 'base=%s\n' "$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Prepare last known dashboard checkpoint
+        id: dashboard_checkpoint
+        run: |
+          base=$(git log -1 --format=%H --grep='^Update Peru dashboard and ranking history
+        env:
+          CUSTOM_TOKEN: ${{ secrets.CUSTOM_TOKEN }}
+      # The upstream action regenerates docs/index.html as a world map.
+      # Restore our Peru dashboard and refresh its public data after each update.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify history storage
+        run: |
+          python3 scripts/test-history.py
+          python3 scripts/test-evolution.py
+      - name: Capture ranking history
+        env:
+          HISTORY_REFRESH_BASE: ${{ steps.history_checkpoint.outputs.base }}
+        run: python3 scripts/capture-history.py --refresh-base "$HISTORY_REFRESH_BASE"
+      - name: Build Peru dashboard
+        run: |
+          python3 scripts/build-site.py
+          python3 scripts/test-seo.py --static-only
+      - name: Save refreshed dashboard
+        run: |
+          git add -A -- docs README.md
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update Peru dashboard and ranking history'
+            git push
+          fi
+)
+          test -n "$base"
+          printf 'base=%s\n' "$base" >> "$GITHUB_OUTPUT"
       - uses: gayanvoice/top-github-users-action@master
         env:
           CUSTOM_TOKEN: ${{ secrets.CUSTOM_TOKEN }}
@@ -46,5 +80,15 @@ jobs:
           git add -A -- docs README.md
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update Peru dashboard and ranking history'
+            git push
+          fi
+      - name: Restore last valid dashboard on failure
+        if: failure() && steps.dashboard_checkpoint.outputs.base != ''
+        env:
+          DASHBOARD_BASE: ${{ steps.dashboard_checkpoint.outputs.base }}
+        run: |
+          git restore --source="$DASHBOARD_BASE" --staged --worktree -- docs README.md
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Restore last valid Peru dashboard after failed refresh'
             git push
           fi
