@@ -1517,3 +1517,39 @@ input[type="checkbox"] { transition: background .15s, background-size .18s var(-
 .skip-link:focus { top: 12px; }
 main:focus { outline: none; }
 @media (prefers-reduced-motion: reduce) { .skip-link { transition: none; } }
+
+/* Perú construye — ranking-first visual direction, scoped to ranking routes. */
+.ranking-redesign .hero { padding-top: 32px; padding-bottom: 32px; }
+.ranking-redesign .hero h1 { font-size: clamp(38px, 4.6vw, 64px); margin: 12px 0; }
+.ranking-redesign .hero > p { font-size: 16px; }
+.ranking-redesign .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 20px; }
+.ranking-redesign .hero-actions a { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 44px; padding: 10px 17px; border-radius: 8px; font-size: 14px; font-weight: 650; }
+.ranking-redesign .hero-actions .hero-primary { background: #fff; color: #85243a; }
+.ranking-redesign .hero-actions .hero-primary:hover { background: #fbe5e5; color: #721a30; }
+.ranking-redesign .hero-actions .hero-secondary { color: #fff; border: 1px solid #ffffff8a; }
+.ranking-redesign .hero-actions .hero-secondary:hover { background: #ffffff18; }
+.ranking-redesign .hero-actions a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.ranking-redesign .hero-meta { margin-top: 16px; }
+.ranking-redesign .stats { margin-top: 14px; margin-bottom: 20px; gap: 12px; }
+.ranking-redesign .stat { padding: 16px 20px; border-top-width: 1px; }
+.ranking-redesign .stat-value { font-size: clamp(25px, 3vw, 36px); margin: 8px 0 5px; }
+.ranking-redesign .stat-label span { display: none; }
+.ranking-redesign .ranking-panel { border-radius: 14px; }
+.ranking-redesign #ranking-title, .ranking-redesign #history-preview { scroll-margin-top: 20px; }
+.ranking-redesign .toolbar { gap: 12px; }
+.ranking-redesign .filters input { width: min(340px, 100%); min-height: 44px; }
+.ranking-redesign #export { background: #fff; color: #85243a; border-color: #dfc7cd; box-shadow: none; }
+.ranking-redesign #export:hover:not(:disabled) { background: #fbecee; color: #721a30; }
+.ranking-redesign .history-preview { border-radius: 16px; margin: 32px 0; padding: 28px; }
+.ranking-redesign .history-preview::before { content: none; }
+@media (max-width: 800px) {
+  .ranking-redesign .hero { padding: 26px 20px; }
+  .ranking-redesign .filters input { width: 100%; }
+  .ranking-redesign .history-preview { padding: 20px; }
+}
+@media (max-width: 480px) {
+  .ranking-redesign .stat { padding: 12px 14px; }
+  .ranking-redesign .stat-value { margin: 0 0 0 12px; }
+  .ranking-redesign .hero h1 { font-size: 38px; }
+  .ranking-redesign .hero-actions a { flex: 1 1 auto; }
+}
