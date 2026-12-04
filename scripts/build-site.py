@@ -244,7 +244,7 @@ def build_pages(data):
                 values = common | {'SEO_HEAD': head_html(path, title, description) + structured_data(path, title, entries, start, crumbs), 'PAGE_TITLE': escape(title),
                     'METRIC': metric, 'CITY': city or '', 'START': str(start), 'RANKING_TITLE': escape(label + (f' · {place}' if city else '') + (f' · Página {page}' if page > 1 else '')),
                     'HERO_TITLE': f'Ranking de GitHub<br><em>en {place}.</em>', 'BREADCRUMBS': breadcrumbs_html(crumbs), 'CITY_CONTEXT': context, 'CITY_SELECTOR': city_selector(city), 'TREND_COVERAGE': escape(trend_coverage),
-                    'HISTORY_PREVIEW': preview(city), 'STAT_SCOPE': f'Perfiles que mencionan {place}' if city else 'Personas y organizaciones de Perú',
+                    'CURRENT_PATH': './' + path, 'HISTORY_PREVIEW': preview(city), 'STAT_SCOPE': f'Perfiles que mencionan {place}' if city else 'Personas y organizaciones de Perú',
                     'USERS': number(len(scoped)), 'CONTRIBUTIONS': number(sum(u['publicContributions'] for u in scoped)), 'FOLLOWERS': number(sum(u['followers'] for u in scoped)),
                     'ROWS': ''.join(row_html(u, ranks[u['login']], metric) for u in entries),
                     'RESULTS': f'Mostrando {start + 1 if scoped else 0}–{min(start + PAGE_SIZE, len(scoped))} de {number(len(scoped))} perfiles', 'PAGE_NAV': nav}
