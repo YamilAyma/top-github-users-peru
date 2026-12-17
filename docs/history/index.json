@@ -8,8 +8,8 @@
     "followers"
   ],
   "daily_window": {
-    "from": "2026-09-18",
-    "through": "2026-12-16",
+    "from": "2026-09-19",
+    "through": "2026-12-17",
     "days": 90
   },
   "series": {
@@ -264,8 +264,8 @@
       },
       {
         "path": "daily/2026-12.json",
-        "bytes": 327335,
-        "snapshots": 12,
+        "bytes": 354624,
+        "snapshots": 13,
         "periods": [
           {
             "period": "2026-12-04",
@@ -337,6 +337,12 @@
             "period": "2026-12-16",
             "date": "2026-12-16",
             "profiles": 963,
+            "closed": true
+          },
+          {
+            "period": "2026-12-17",
+            "date": "2026-12-17",
+            "profiles": 963,
             "closed": false
           }
         ]
@@ -345,7 +351,7 @@
     "monthly": [
       {
         "path": "monthly/2026.json",
-        "bytes": 81747,
+        "bytes": 81741,
         "snapshots": 3,
         "periods": [
           {
@@ -362,7 +368,7 @@
           },
           {
             "period": "2026-12",
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "profiles": 963,
             "closed": false
           }
@@ -372,12 +378,12 @@
     "yearly": [
       {
         "path": "yearly/2026.json",
-        "bytes": 27401,
+        "bytes": 27395,
         "snapshots": 1,
         "periods": [
           {
             "period": "2026",
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "profiles": 963,
             "closed": false
           }
@@ -386,9 +392,9 @@
     ]
   },
   "latest": {
-    "date": "2026-12-16",
-    "source_commit": "9760b58c87df134d319de713c85ccea5ca583022",
-    "source_updated_at": "2026-12-16T11:39:06Z",
+    "date": "2026-12-17",
+    "source_commit": "9a6fc852a7bda839b0f1f9f867ec6c9111753597",
+    "source_updated_at": "2026-12-17T05:29:46Z",
     "profiles": 963
   }
 }
