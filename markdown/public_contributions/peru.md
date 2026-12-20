@@ -5,7 +5,7 @@
 	<img align="right" width="200" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Flag_of_Peru.svg" alt="Peru">
 </a>
 
-The `public contributions` by users in Peru on `2026/12/19 4:47 AM UTC`. This list contains users from `Peru` and cities `Lima` `Arequipa` `Trujillo` `Chiclayo` `Piura` `Huancayo` `Cusco` `Iquitos` `Pucallpa` `Chimbote` `Tacna` `Juliaca` `Ica` `Cajamarca` `Sullana` `Ayacucho` `Tarapoto` `Puno` `Huacho` `Pisco` `Chachapoyas` `Huaraz` `Abancay` `Callao` `Huancavelica` `Huanuco` `Puerto-maldonado` `Moquegua` `Cerro-de-pasco` `Moyobamba` `Tumbes` `Talara` `Chincha` `Huaral`.
+The `public contributions` by users in Peru on `2026/12/20 4:35 AM UTC`. This list contains users from `Peru` and cities `Lima` `Arequipa` `Trujillo` `Chiclayo` `Piura` `Huancayo` `Cusco` `Iquitos` `Pucallpa` `Chimbote` `Tacna` `Juliaca` `Ica` `Cajamarca` `Sullana` `Ayacucho` `Tarapoto` `Puno` `Huacho` `Pisco` `Chachapoyas` `Huaraz` `Abancay` `Callao` `Huancavelica` `Huanuco` `Puerto-maldonado` `Moquegua` `Cerro-de-pasco` `Moyobamba` `Tumbes` `Talara` `Chincha` `Huaral`.
 
 There are `1 countries` and `34 cities` can be found [here](https://github.com/YamilAyma/top-github-users-peru).
 
@@ -117,7 +117,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>@risinghq </td>
 		<td>No Twitter Username</td>
 		<td>Lima, Perú</td>
-		<td>21139</td>
+		<td>21530</td>
 	</tr>
 	<tr>
 		<td>2</td>
@@ -130,7 +130,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Peru</td>
-		<td>13686</td>
+		<td>13785</td>
 	</tr>
 	<tr>
 		<td>3</td>
@@ -143,7 +143,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Vercel </td>
 		<td><a href="https://twitter.com/raillyhugo">raillyhugo</a></td>
 		<td>Peru, Argentina</td>
-		<td>9893</td>
+		<td>9920</td>
 	</tr>
 	<tr>
 		<td>4</td>
@@ -156,7 +156,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Niway.dev </td>
 		<td>No Twitter Username</td>
 		<td>Lima, Peru</td>
-		<td>8410</td>
+		<td>8469</td>
 	</tr>
 	<tr>
 		<td>5</td>
@@ -169,7 +169,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Daffy.org </td>
 		<td><a href="https://twitter.com/sergiodxa">sergiodxa</a></td>
 		<td>Lima, Perú</td>
-		<td>7598</td>
+		<td>7599</td>
 	</tr>
 	<tr>
 		<td>6</td>
@@ -182,7 +182,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Leotrs.com </td>
 		<td>No Twitter Username</td>
 		<td>Leipzig, Lima, Boston</td>
-		<td>7113</td>
+		<td>7179</td>
 	</tr>
 	<tr>
 		<td>7</td>
@@ -195,7 +195,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Peru, Colombia</td>
-		<td>5785</td>
+		<td>5831</td>
 	</tr>
 	<tr>
 		<td>8</td>
@@ -286,7 +286,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td><a href="https://twitter.com/MineiToshio">MineiToshio</a></td>
 		<td>Lima / Perú</td>
-		<td>3924</td>
+		<td>3946</td>
 	</tr>
 	<tr>
 		<td>15</td>
@@ -364,7 +364,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>@cofoundy </td>
 		<td>No Twitter Username</td>
 		<td>Lima, Peru</td>
-		<td>3149</td>
+		<td>3151</td>
 	</tr>
 	<tr>
 		<td>21</td>
@@ -377,7 +377,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>@beeznest  @mozillaperu <br/></td>
 		<td>No Twitter Username</td>
 		<td>Chiclayo, Perú</td>
-		<td>3121</td>
+		<td>3136</td>
 	</tr>
 	<tr>
 		<td>22</td>
@@ -403,7 +403,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Ccvass </td>
 		<td><a href="https://twitter.com/alfonsodg">alfonsodg</a></td>
 		<td>Lima, Perú</td>
-		<td>3001</td>
+		<td>3007</td>
 	</tr>
 	<tr>
 		<td>24</td>
@@ -447,6 +447,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>27</td>
 		<td>
+			<a href="https://github.com/R0SEWT">
+				<img src="https://avatars.githubusercontent.com/u/102562850?s=72&u=3f3301b31b539a3de507b6a49ac674c0ccc8f263&v=4" width="24" alt="Avatar of R0SEWT"> R0SEWT
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#R0SEWT">Copy rank badge</a><br/>
+			Rody Vilchez
+		</td>
+		<td>@centro-internaciona @lab-ec-upc </td>
+		<td>No Twitter Username</td>
+		<td>Lima, Peru</td>
+		<td>2581</td>
+	</tr>
+	<tr>
+		<td>28</td>
+		<td>
 			<a href="https://github.com/JaimeTR">
 				<img src="https://avatars.githubusercontent.com/u/38092883?s=72&u=4ec0cb936ee9461c320202d4bdc45dcba54e2591&v=4" width="24" alt="Avatar of JaimeTR"> JaimeTR
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#JaimeTR">Copy rank badge</a><br/>
@@ -455,10 +468,10 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Devmark </td>
 		<td>No Twitter Username</td>
 		<td>Lima - Perú</td>
-		<td>2305</td>
+		<td>2306</td>
 	</tr>
 	<tr>
-		<td>28</td>
+		<td>29</td>
 		<td>
 			<a href="https://github.com/csaybar">
 				<img src="https://avatars.githubusercontent.com/u/16768318?s=72&u=8d62017707e27144c808c5314dbace7f2d89e6ad&v=4" width="24" alt="Avatar of csaybar"> csaybar
@@ -468,20 +481,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>@asterisk-labs  </td>
 		<td>No Twitter Username</td>
 		<td>Lima, Peru</td>
-		<td>2253</td>
-	</tr>
-	<tr>
-		<td>29</td>
-		<td>
-			<a href="https://github.com/R0SEWT">
-				<img src="https://avatars.githubusercontent.com/u/102562850?s=72&u=3f3301b31b539a3de507b6a49ac674c0ccc8f263&v=4" width="24" alt="Avatar of R0SEWT"> R0SEWT
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#R0SEWT">Copy rank badge</a><br/>
-			Rody Vilchez
-		</td>
-		<td>@centro-internaciona @lab-ec-upc </td>
-		<td>No Twitter Username</td>
-		<td>Lima, Peru</td>
-		<td>2189</td>
+		<td>2267</td>
 	</tr>
 	<tr>
 		<td>30</td>
@@ -494,7 +494,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Universidad Nacional Micaela Bastidas<br/>De<br/>Apurímac<br/></td>
 		<td><a href="https://twitter.com/CrisOliveraDev">CrisOliveraDev</a></td>
 		<td>Peru</td>
-		<td>2075</td>
+		<td>2091</td>
 	</tr>
 	<tr>
 		<td>31</td>
@@ -546,7 +546,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Utec </td>
 		<td>No Twitter Username</td>
 		<td>Peru</td>
-		<td>1785</td>
+		<td>1795</td>
 	</tr>
 	<tr>
 		<td>35</td>
@@ -572,7 +572,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lima, Perú</td>
-		<td>1678</td>
+		<td>1684</td>
 	</tr>
 	<tr>
 		<td>37</td>
@@ -624,7 +624,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Ntt Data </td>
 		<td>No Twitter Username</td>
 		<td>Peru</td>
-		<td>1510</td>
+		<td>1514</td>
 	</tr>
 	<tr>
 		<td>41</td>
@@ -663,7 +663,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td><a href="https://twitter.com/SkyZeroZx">SkyZeroZx</a></td>
 		<td>Lima</td>
-		<td>1488</td>
+		<td>1489</td>
 	</tr>
 	<tr>
 		<td>44</td>
@@ -715,7 +715,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Trujillo/La Libertad</td>
-		<td>1248</td>
+		<td>1259</td>
 	</tr>
 	<tr>
 		<td>48</td>
@@ -806,7 +806,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Meta </td>
 		<td>No Twitter Username</td>
 		<td>LIMA</td>
-		<td>962</td>
+		<td>963</td>
 	</tr>
 	<tr>
 		<td>55</td>
@@ -863,6 +863,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>59</td>
 		<td>
+			<a href="https://github.com/PaulESantos">
+				<img src="https://avatars.githubusercontent.com/u/16847375?s=72&u=fcc0328448f4fd9e3af899ccb1ad8bc24aa74325&v=4" width="24" alt="Avatar of PaulESantos"> PaulESantos
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#PaulESantos">Copy rank badge</a><br/>
+			Paul E.Santoa
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Cusco - Peru</td>
+		<td>908</td>
+	</tr>
+	<tr>
+		<td>60</td>
+		<td>
 			<a href="https://github.com/jmayta1984">
 				<img src="https://avatars.githubusercontent.com/u/38768001?s=72&u=bbd362b11ba436d96f39ba353c1e7720d6ae5e61&v=4" width="24" alt="Avatar of jmayta1984"> jmayta1984
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#jmayta1984">Copy rank badge</a><br/>
@@ -872,19 +885,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Twitter Username</td>
 		<td>Lima, Perú</td>
 		<td>904</td>
-	</tr>
-	<tr>
-		<td>60</td>
-		<td>
-			<a href="https://github.com/PaulESantos">
-				<img src="https://avatars.githubusercontent.com/u/16847375?s=72&u=fcc0328448f4fd9e3af899ccb1ad8bc24aa74325&v=4" width="24" alt="Avatar of PaulESantos"> PaulESantos
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#PaulESantos">Copy rank badge</a><br/>
-			Paul E.Santoa
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Cusco - Peru</td>
-		<td>903</td>
 	</tr>
 	<tr>
 		<td>61</td>
@@ -936,7 +936,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>10pearls </td>
 		<td>No Twitter Username</td>
 		<td>Lima</td>
-		<td>888</td>
+		<td>889</td>
 	</tr>
 	<tr>
 		<td>65</td>
@@ -949,7 +949,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>@ouracademy  </td>
 		<td>No Twitter Username</td>
 		<td>Lima, Perú</td>
-		<td>881</td>
+		<td>886</td>
 	</tr>
 	<tr>
 		<td>66</td>
@@ -967,6 +967,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>67</td>
 		<td>
+			<a href="https://github.com/alainm23">
+				<img src="https://avatars.githubusercontent.com/u/33765137?s=72&u=768bf9fbdddce132baf9df37bc6a4f289a9640af&v=4" width="24" alt="Avatar of alainm23"> alainm23
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#alainm23">Copy rank badge</a><br/>
+			Alain
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/alainm23">alainm23</a></td>
+		<td>Cusco, Cusco, Perú</td>
+		<td>839</td>
+	</tr>
+	<tr>
+		<td>68</td>
+		<td>
 			<a href="https://github.com/juliogarciag">
 				<img src="https://avatars.githubusercontent.com/u/362584?s=72&u=255b0d787540fe81c3d874f84d9fdf6fb0b15bd2&v=4" width="24" alt="Avatar of juliogarciag"> juliogarciag
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#juliogarciag">Copy rank badge</a><br/>
@@ -978,7 +991,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>831</td>
 	</tr>
 	<tr>
-		<td>68</td>
+		<td>69</td>
 		<td>
 			<a href="https://github.com/stiffis">
 				<img src="https://avatars.githubusercontent.com/u/172445563?s=72&u=332341a2bef72b2caf842e3687ea79cf2500e4f9&v=4" width="24" alt="Avatar of stiffis"> stiffis
@@ -991,7 +1004,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>831</td>
 	</tr>
 	<tr>
-		<td>69</td>
+		<td>70</td>
 		<td>
 			<a href="https://github.com/jofrantoba">
 				<img src="https://avatars.githubusercontent.com/u/3167019?s=72&u=ad48dbdb57db87ba2cb1c4c0b06963a8570263cc&v=4" width="24" alt="Avatar of jofrantoba"> jofrantoba
@@ -1004,19 +1017,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>826</td>
 	</tr>
 	<tr>
-		<td>70</td>
-		<td>
-			<a href="https://github.com/alainm23">
-				<img src="https://avatars.githubusercontent.com/u/33765137?s=72&u=768bf9fbdddce132baf9df37bc6a4f289a9640af&v=4" width="24" alt="Avatar of alainm23"> alainm23
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#alainm23">Copy rank badge</a><br/>
-			Alain
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/alainm23">alainm23</a></td>
-		<td>Cusco, Cusco, Perú</td>
-		<td>825</td>
-	</tr>
-	<tr>
 		<td>71</td>
 		<td>
 			<a href="https://github.com/alonsobsd">
@@ -1027,7 +1027,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lima, Perú</td>
-		<td>812</td>
+		<td>815</td>
 	</tr>
 	<tr>
 		<td>72</td>
@@ -1053,7 +1053,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>@vallegrande </td>
 		<td>No Twitter Username</td>
 		<td>San Vicente - Cañete - Lima</td>
-		<td>799</td>
+		<td>801</td>
 	</tr>
 	<tr>
 		<td>74</td>
@@ -1066,7 +1066,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>@nonhuman-site </td>
 		<td><a href="https://twitter.com/jorgemunozla">jorgemunozla</a></td>
 		<td>Lima, Peru</td>
-		<td>787</td>
+		<td>795</td>
 	</tr>
 	<tr>
 		<td>75</td>
@@ -1079,7 +1079,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lima</td>
-		<td>786</td>
+		<td>790</td>
 	</tr>
 	<tr>
 		<td>76</td>
@@ -1144,7 +1144,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Peru</td>
-		<td>759</td>
+		<td>764</td>
 	</tr>
 	<tr>
 		<td>81</td>
@@ -1235,7 +1235,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Lullabot & Heydru! </td>
 		<td><a href="https://twitter.com/edutrul">edutrul</a></td>
 		<td>Lima, Peru</td>
-		<td>726</td>
+		<td>725</td>
 	</tr>
 	<tr>
 		<td>88</td>
@@ -1313,7 +1313,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lima, Peru</td>
-		<td>676</td>
+		<td>673</td>
 	</tr>
 	<tr>
 		<td>94</td>
@@ -1378,10 +1378,23 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Elliotgaramendi </td>
 		<td>No Twitter Username</td>
 		<td>Perú, Lima</td>
-		<td>649</td>
+		<td>655</td>
 	</tr>
 	<tr>
 		<td>99</td>
+		<td>
+			<a href="https://github.com/pablodz">
+				<img src="https://avatars.githubusercontent.com/u/28235457?s=72&u=567a3bd45bf1649bc52ae348b76a27b92c47b530&v=4" width="24" alt="Avatar of pablodz"> pablodz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#pablodz">Copy rank badge</a><br/>
+			Pablo
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Peru</td>
+		<td>634</td>
+	</tr>
+	<tr>
+		<td>100</td>
 		<td>
 			<a href="https://github.com/jmontes50">
 				<img src="https://avatars.githubusercontent.com/u/7518464?s=72&u=c9c3e57df29031e46b3c603edb9aacebe80bb929&v=4" width="24" alt="Avatar of jmontes50"> jmontes50
@@ -1394,20 +1407,20 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>630</td>
 	</tr>
 	<tr>
-		<td>100</td>
+		<td>101</td>
 		<td>
-			<a href="https://github.com/pablodz">
-				<img src="https://avatars.githubusercontent.com/u/28235457?s=72&u=567a3bd45bf1649bc52ae348b76a27b92c47b530&v=4" width="24" alt="Avatar of pablodz"> pablodz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#pablodz">Copy rank badge</a><br/>
-			Pablo
+			<a href="https://github.com/gcavanunez">
+				<img src="https://avatars.githubusercontent.com/u/9332696?s=72&u=2056d0dd94e207df379586a0eebed23a48a935a6&v=4" width="24" alt="Avatar of gcavanunez"> gcavanunez
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#gcavanunez">Copy rank badge</a><br/>
+			Guillermo Cava
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Peru</td>
-		<td>628</td>
+		<td><a href="https://twitter.com/gcavanunez">gcavanunez</a></td>
+		<td>Lima, Peru</td>
+		<td>620</td>
 	</tr>
 	<tr>
-		<td>101</td>
+		<td>102</td>
 		<td>
 			<a href="https://github.com/JhonAQ">
 				<img src="https://avatars.githubusercontent.com/u/139652922?s=72&u=6318f8c516349a9e69365efb64eb177506be0b1d&v=4" width="24" alt="Avatar of JhonAQ"> JhonAQ
@@ -1420,7 +1433,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>613</td>
 	</tr>
 	<tr>
-		<td>102</td>
+		<td>103</td>
 		<td>
 			<a href="https://github.com/harold18m">
 				<img src="https://avatars.githubusercontent.com/u/118697566?s=72&u=4621dd1e819b22717aa9f6a20ccc955c4bf39893&v=4" width="24" alt="Avatar of harold18m"> harold18m
@@ -1433,7 +1446,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>613</td>
 	</tr>
 	<tr>
-		<td>103</td>
+		<td>104</td>
 		<td>
 			<a href="https://github.com/rqbazan">
 				<img src="https://avatars.githubusercontent.com/u/8689272?s=72&u=b2167e1433ed0c2a74d66f1e14b0cafa6cebc0cb&v=4" width="24" alt="Avatar of rqbazan"> rqbazan
@@ -1446,7 +1459,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>608</td>
 	</tr>
 	<tr>
-		<td>104</td>
+		<td>105</td>
 		<td>
 			<a href="https://github.com/akobashikawa">
 				<img src="https://avatars.githubusercontent.com/u/108734?s=72&u=1621150edb28bb4461bc2a755ebfab4e7717ac51&v=4" width="24" alt="Avatar of akobashikawa"> akobashikawa
@@ -1459,19 +1472,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>595</td>
 	</tr>
 	<tr>
-		<td>105</td>
-		<td>
-			<a href="https://github.com/gcavanunez">
-				<img src="https://avatars.githubusercontent.com/u/9332696?s=72&u=2056d0dd94e207df379586a0eebed23a48a935a6&v=4" width="24" alt="Avatar of gcavanunez"> gcavanunez
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#gcavanunez">Copy rank badge</a><br/>
-			Guillermo Cava
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/gcavanunez">gcavanunez</a></td>
-		<td>Lima, Peru</td>
-		<td>589</td>
-	</tr>
-	<tr>
 		<td>106</td>
 		<td>
 			<a href="https://github.com/pebeto">
@@ -1482,7 +1482,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>@hoja-solutions  </td>
 		<td><a href="https://twitter.com/xxxpebetoxxx">xxxpebetoxxx</a></td>
 		<td>Trujillo, Perú</td>
-		<td>582</td>
+		<td>583</td>
 	</tr>
 	<tr>
 		<td>107</td>
@@ -1508,7 +1508,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>David Castillo </td>
 		<td><a href="https://twitter.com/David_CastiAlv">David_CastiAlv</a></td>
 		<td>Lima, Perú</td>
-		<td>553</td>
+		<td>562</td>
 	</tr>
 	<tr>
 		<td>109</td>
@@ -1547,7 +1547,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td><a href="https://twitter.com/joelibaceta">joelibaceta</a></td>
 		<td>Lima, Peru</td>
-		<td>537</td>
+		<td>538</td>
 	</tr>
 	<tr>
 		<td>112</td>
@@ -1560,7 +1560,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td><a href="https://twitter.com/DevElCuy">DevElCuy</a></td>
 		<td>Lima, Perú</td>
-		<td>526</td>
+		<td>532</td>
 	</tr>
 	<tr>
 		<td>113</td>
@@ -1599,7 +1599,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>@stixcode  </td>
 		<td>No Twitter Username</td>
 		<td>Lima, Peru</td>
-		<td>505</td>
+		<td>506</td>
 	</tr>
 	<tr>
 		<td>116</td>
@@ -1643,6 +1643,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>119</td>
 		<td>
+			<a href="https://github.com/JkDevArg">
+				<img src="https://avatars.githubusercontent.com/u/69984125?s=72&u=f173661b32afa18ed52a146992c49f282cd8d23c&v=4" width="24" alt="Avatar of JkDevArg"> JkDevArg
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#JkDevArg">Copy rank badge</a><br/>
+			JkDev
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Argentina/Peru</td>
+		<td>488</td>
+	</tr>
+	<tr>
+		<td>120</td>
+		<td>
 			<a href="https://github.com/alexander-ae">
 				<img src="https://avatars.githubusercontent.com/u/571745?s=72&u=5b2f728069d7c1cb418ac8f2ab2130eec73f4d99&v=4" width="24" alt="Avatar of alexander-ae"> alexander-ae
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#alexander-ae">Copy rank badge</a><br/>
@@ -1654,7 +1667,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>487</td>
 	</tr>
 	<tr>
-		<td>120</td>
+		<td>121</td>
 		<td>
 			<a href="https://github.com/oscargicast">
 				<img src="https://avatars.githubusercontent.com/u/1572530?s=72&u=09d11ae0116436eef41e659cde6a59d57744d1f4&v=4" width="24" alt="Avatar of oscargicast"> oscargicast
@@ -1665,19 +1678,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Twitter Username</td>
 		<td>Lima, Perú</td>
 		<td>486</td>
-	</tr>
-	<tr>
-		<td>121</td>
-		<td>
-			<a href="https://github.com/JkDevArg">
-				<img src="https://avatars.githubusercontent.com/u/69984125?s=72&u=f173661b32afa18ed52a146992c49f282cd8d23c&v=4" width="24" alt="Avatar of JkDevArg"> JkDevArg
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#JkDevArg">Copy rank badge</a><br/>
-			JkDev
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Argentina/Peru</td>
-		<td>484</td>
 	</tr>
 	<tr>
 		<td>122</td>
@@ -1742,7 +1742,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Peru</td>
-		<td>468</td>
+		<td>471</td>
 	</tr>
 	<tr>
 		<td>127</td>
@@ -1773,6 +1773,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>129</td>
 		<td>
+			<a href="https://github.com/davidmariolc">
+				<img src="https://avatars.githubusercontent.com/u/64096637?s=72&u=68b013677266f4bd3c9ca2fb7dc1fafbdd38e38e&v=4" width="24" alt="Avatar of davidmariolc"> davidmariolc
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#davidmariolc">Copy rank badge</a><br/>
+			David Licla
+		</td>
+		<td>Software Engineer </td>
+		<td><a href="https://twitter.com/davidmariolc">davidmariolc</a></td>
+		<td>Ciudad de Ica, Perú</td>
+		<td>454</td>
+	</tr>
+	<tr>
+		<td>130</td>
+		<td>
 			<a href="https://github.com/cjosue15">
 				<img src="https://avatars.githubusercontent.com/u/51803643?s=72&u=309b3a8347878b6bc73691900101030a6db3f2ae&v=4" width="24" alt="Avatar of cjosue15"> cjosue15
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#cjosue15">Copy rank badge</a><br/>
@@ -1784,7 +1797,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>453</td>
 	</tr>
 	<tr>
-		<td>130</td>
+		<td>131</td>
 		<td>
 			<a href="https://github.com/giancarlosisasi">
 				<img src="https://avatars.githubusercontent.com/u/17274950?s=72&u=8af896f2c2bb94b80ca87ee611d9e9f227d1b595&v=4" width="24" alt="Avatar of giancarlosisasi"> giancarlosisasi
@@ -1797,7 +1810,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>447</td>
 	</tr>
 	<tr>
-		<td>131</td>
+		<td>132</td>
 		<td>
 			<a href="https://github.com/usedilver">
 				<img src="https://avatars.githubusercontent.com/u/29830848?s=72&u=8a07cf280110572bbf77557afae6ad7ff0cbf595&v=4" width="24" alt="Avatar of usedilver"> usedilver
@@ -1808,19 +1821,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td><a href="https://twitter.com/usedilver">usedilver</a></td>
 		<td>Trujillo - Perú</td>
 		<td>443</td>
-	</tr>
-	<tr>
-		<td>132</td>
-		<td>
-			<a href="https://github.com/davidmariolc">
-				<img src="https://avatars.githubusercontent.com/u/64096637?s=72&u=68b013677266f4bd3c9ca2fb7dc1fafbdd38e38e&v=4" width="24" alt="Avatar of davidmariolc"> davidmariolc
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#davidmariolc">Copy rank badge</a><br/>
-			David Licla
-		</td>
-		<td>Software Engineer </td>
-		<td><a href="https://twitter.com/davidmariolc">davidmariolc</a></td>
-		<td>Ciudad de Ica, Perú</td>
-		<td>442</td>
 	</tr>
 	<tr>
 		<td>133</td>
@@ -1838,6 +1838,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>134</td>
 		<td>
+			<a href="https://github.com/AnthonyLzq">
+				<img src="https://avatars.githubusercontent.com/u/43073718?s=72&u=167cf21907318fb11916eb38805235f80926acf6&v=4" width="24" alt="Avatar of AnthonyLzq"> AnthonyLzq
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#AnthonyLzq">Copy rank badge</a><br/>
+			Anthony Luzquiños
+		</td>
+		<td>Distillery </td>
+		<td><a href="https://twitter.com/Anthony_Lzq">Anthony_Lzq</a></td>
+		<td>Lima, Perú</td>
+		<td>440</td>
+	</tr>
+	<tr>
+		<td>135</td>
+		<td>
 			<a href="https://github.com/DireEspinalP">
 				<img src="https://avatars.githubusercontent.com/u/270760172?s=72&u=3d1b80722a51db7b2c450a361ee5e5d3fb6f8cde&v=4" width="24" alt="Avatar of DireEspinalP"> DireEspinalP
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#DireEspinalP">Copy rank badge</a><br/>
@@ -1849,7 +1862,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>439</td>
 	</tr>
 	<tr>
-		<td>135</td>
+		<td>136</td>
 		<td>
 			<a href="https://github.com/x-name15">
 				<img src="https://avatars.githubusercontent.com/u/69986110?s=72&u=253929653fc43ecf86e07abb4c5a22103d11d4c2&v=4" width="24" alt="Avatar of x-name15"> x-name15
@@ -1860,19 +1873,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Twitter Username</td>
 		<td>Spain - Peru</td>
 		<td>437</td>
-	</tr>
-	<tr>
-		<td>136</td>
-		<td>
-			<a href="https://github.com/AnthonyLzq">
-				<img src="https://avatars.githubusercontent.com/u/43073718?s=72&u=167cf21907318fb11916eb38805235f80926acf6&v=4" width="24" alt="Avatar of AnthonyLzq"> AnthonyLzq
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#AnthonyLzq">Copy rank badge</a><br/>
-			Anthony Luzquiños
-		</td>
-		<td>Distillery </td>
-		<td><a href="https://twitter.com/Anthony_Lzq">Anthony_Lzq</a></td>
-		<td>Lima, Perú</td>
-		<td>434</td>
 	</tr>
 	<tr>
 		<td>137</td>
@@ -1903,19 +1903,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>139</td>
 		<td>
-			<a href="https://github.com/user0608">
-				<img src="https://avatars.githubusercontent.com/u/37247825?s=72&u=960fc69b56e6c8939c21ad3e0085ea571d45fe0a&v=4" width="24" alt="Avatar of user0608"> user0608
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#user0608">Copy rank badge</a><br/>
-			Kevin Saucedo
-		</td>
-		<td>Sfperu </td>
-		<td>No Twitter Username</td>
-		<td>Peru</td>
-		<td>420</td>
-	</tr>
-	<tr>
-		<td>140</td>
-		<td>
 			<a href="https://github.com/NunezGabriel">
 				<img src="https://avatars.githubusercontent.com/u/51795012?s=72&u=b054e4ad0e8986614e1551c156aea4011670bde4&v=4" width="24" alt="Avatar of NunezGabriel"> NunezGabriel
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#NunezGabriel">Copy rank badge</a><br/>
@@ -1927,7 +1914,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>412</td>
 	</tr>
 	<tr>
-		<td>141</td>
+		<td>140</td>
 		<td>
 			<a href="https://github.com/elisealcala">
 				<img src="https://avatars.githubusercontent.com/u/16949569?s=72&u=da153ecd87b4a044be127dae6119f4742e3fc8d5&v=4" width="24" alt="Avatar of elisealcala"> elisealcala
@@ -1940,7 +1927,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>403</td>
 	</tr>
 	<tr>
-		<td>142</td>
+		<td>141</td>
 		<td>
 			<a href="https://github.com/Aireck2">
 				<img src="https://avatars.githubusercontent.com/u/48773893?s=72&u=ed5b3ea53e7ffbb2a99c279a41a5f7ce5112ce04&v=4" width="24" alt="Avatar of Aireck2"> Aireck2
@@ -1953,7 +1940,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>403</td>
 	</tr>
 	<tr>
-		<td>143</td>
+		<td>142</td>
 		<td>
 			<a href="https://github.com/gerargram2006">
 				<img src="https://avatars.githubusercontent.com/u/285278922?s=72&u=242196425a303cc693e2da132a5efb97484a55c9&v=4" width="24" alt="Avatar of gerargram2006"> gerargram2006
@@ -1966,7 +1953,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>403</td>
 	</tr>
 	<tr>
-		<td>144</td>
+		<td>143</td>
 		<td>
 			<a href="https://github.com/taldr27">
 				<img src="https://avatars.githubusercontent.com/u/107952724?s=72&u=8b416562c50d25ea4c04715f1a5b6b74806ad265&v=4" width="24" alt="Avatar of taldr27"> taldr27
@@ -1976,10 +1963,10 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Full Stack Developer </td>
 		<td>No Twitter Username</td>
 		<td>Peru</td>
-		<td>396</td>
+		<td>397</td>
 	</tr>
 	<tr>
-		<td>145</td>
+		<td>144</td>
 		<td>
 			<a href="https://github.com/rafnixg">
 				<img src="https://avatars.githubusercontent.com/u/10915285?s=72&u=0fb27533638f31547ab8e9be2b92c5a6e038d254&v=4" width="24" alt="Avatar of rafnixg"> rafnixg
@@ -1992,7 +1979,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>395</td>
 	</tr>
 	<tr>
-		<td>146</td>
+		<td>145</td>
 		<td>
 			<a href="https://github.com/angelolev">
 				<img src="https://avatars.githubusercontent.com/u/1801446?s=72&u=9af7757898a672f541da1d685581f59bdd80d440&v=4" width="24" alt="Avatar of angelolev"> angelolev
@@ -2005,7 +1992,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>384</td>
 	</tr>
 	<tr>
-		<td>147</td>
+		<td>146</td>
 		<td>
 			<a href="https://github.com/mishrole">
 				<img src="https://avatars.githubusercontent.com/u/25912465?s=72&u=f892a694ba48461c17dad64ccddd9a3758e45d24&v=4" width="24" alt="Avatar of mishrole"> mishrole
@@ -2018,7 +2005,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>384</td>
 	</tr>
 	<tr>
-		<td>148</td>
+		<td>147</td>
 		<td>
 			<a href="https://github.com/nesodev">
 				<img src="https://avatars.githubusercontent.com/u/125885880?s=72&u=ba1fbdf804cf1b69f4b465dd4aab8a6638212780&v=4" width="24" alt="Avatar of nesodev"> nesodev
@@ -2031,7 +2018,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>381</td>
 	</tr>
 	<tr>
-		<td>149</td>
+		<td>148</td>
 		<td>
 			<a href="https://github.com/Daniee19">
 				<img src="https://avatars.githubusercontent.com/u/142465643?s=72&u=e12d31d49031ea5d7566d1dbf0cfe972b4dfe98a&v=4" width="24" alt="Avatar of Daniee19"> Daniee19
@@ -2044,7 +2031,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>376</td>
 	</tr>
 	<tr>
-		<td>150</td>
+		<td>149</td>
 		<td>
 			<a href="https://github.com/ivandevp">
 				<img src="https://avatars.githubusercontent.com/u/9284690?s=72&u=9db1849b3e8e9de28929cf1f43919bf64f265fa5&v=4" width="24" alt="Avatar of ivandevp"> ivandevp
@@ -2057,7 +2044,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>370</td>
 	</tr>
 	<tr>
-		<td>151</td>
+		<td>150</td>
 		<td>
 			<a href="https://github.com/kaloslazo">
 				<img src="https://avatars.githubusercontent.com/u/118573214?s=72&u=eaea2a33c8771539d2ecbcfe452046cbcf5ee494&v=4" width="24" alt="Avatar of kaloslazo"> kaloslazo
@@ -2070,7 +2057,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>367</td>
 	</tr>
 	<tr>
-		<td>152</td>
+		<td>151</td>
 		<td>
 			<a href="https://github.com/elidepb">
 				<img src="https://avatars.githubusercontent.com/u/99272507?s=72&u=cf69ca36e4027580a3c1cf7f0ca30a2cc0367b5a&v=4" width="24" alt="Avatar of elidepb"> elidepb
@@ -2083,7 +2070,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>364</td>
 	</tr>
 	<tr>
-		<td>153</td>
+		<td>152</td>
 		<td>
 			<a href="https://github.com/dev-lusaja">
 				<img src="https://avatars.githubusercontent.com/u/11140284?s=72&u=92762fce54b2242cf84beafbad0be507bb9b1ac2&v=4" width="24" alt="Avatar of dev-lusaja"> dev-lusaja
@@ -2096,7 +2083,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>364</td>
 	</tr>
 	<tr>
-		<td>154</td>
+		<td>153</td>
 		<td>
 			<a href="https://github.com/renato145">
 				<img src="https://avatars.githubusercontent.com/u/6003546?s=72&u=dcd238062e5efad47189aeb944a20f8e57a1a811&v=4" width="24" alt="Avatar of renato145"> renato145
@@ -2109,7 +2096,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>363</td>
 	</tr>
 	<tr>
-		<td>155</td>
+		<td>154</td>
 		<td>
 			<a href="https://github.com/blashstar">
 				<img src="https://avatars.githubusercontent.com/u/986237?s=72&u=39ff52c883585de1cd8c5428a391e0d5c0bc7d41&v=4" width="24" alt="Avatar of blashstar"> blashstar
@@ -2122,7 +2109,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>349</td>
 	</tr>
 	<tr>
-		<td>156</td>
+		<td>155</td>
 		<td>
 			<a href="https://github.com/eperedo">
 				<img src="https://avatars.githubusercontent.com/u/461124?s=72&u=3c93eb00adc26b974a8357c7ba36b30edb879795&v=4" width="24" alt="Avatar of eperedo"> eperedo
@@ -2135,7 +2122,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>346</td>
 	</tr>
 	<tr>
-		<td>157</td>
+		<td>156</td>
 		<td>
 			<a href="https://github.com/EzerZuniga">
 				<img src="https://avatars.githubusercontent.com/u/214755104?s=72&u=f00d3341f009cdd892273641430a366d95254b60&v=4" width="24" alt="Avatar of EzerZuniga"> EzerZuniga
@@ -2148,7 +2135,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>345</td>
 	</tr>
 	<tr>
-		<td>158</td>
+		<td>157</td>
 		<td>
 			<a href="https://github.com/lmcanavals">
 				<img src="https://avatars.githubusercontent.com/u/43156214?s=72&u=0ade1a5a088182b725f264277f43d1611362ac96&v=4" width="24" alt="Avatar of lmcanavals"> lmcanavals
@@ -2159,6 +2146,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td><a href="https://twitter.com/lmcanavals">lmcanavals</a></td>
 		<td>Lima, Perú</td>
 		<td>342</td>
+	</tr>
+	<tr>
+		<td>158</td>
+		<td>
+			<a href="https://github.com/AzucenaGrecia">
+				<img src="https://avatars.githubusercontent.com/u/58397882?s=72&u=511d9917a857bf94209e0718d23b09e3bb666dfe&v=4" width="24" alt="Avatar of AzucenaGrecia"> AzucenaGrecia
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#AzucenaGrecia">Copy rank badge</a><br/>
+			Grecia Azucena Delgado Muñoz
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/chezzgre">chezzgre</a></td>
+		<td>Peru, Lima</td>
+		<td>341</td>
 	</tr>
 	<tr>
 		<td>159</td>
@@ -2280,19 +2280,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>168</td>
 		<td>
-			<a href="https://github.com/AzucenaGrecia">
-				<img src="https://avatars.githubusercontent.com/u/58397882?s=72&u=511d9917a857bf94209e0718d23b09e3bb666dfe&v=4" width="24" alt="Avatar of AzucenaGrecia"> AzucenaGrecia
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#AzucenaGrecia">Copy rank badge</a><br/>
-			Grecia Azucena Delgado Muñoz
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/chezzgre">chezzgre</a></td>
-		<td>Peru, Lima</td>
-		<td>302</td>
-	</tr>
-	<tr>
-		<td>169</td>
-		<td>
 			<a href="https://github.com/Marcio-Moraes">
 				<img src="https://avatars.githubusercontent.com/u/45323822?s=72&u=778ff885ad4f9b68e201ccd8dd60e00ddd6d97f6&v=4" width="24" alt="Avatar of Marcio-Moraes"> Marcio-Moraes
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#Marcio-Moraes">Copy rank badge</a><br/>
@@ -2304,7 +2291,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>301</td>
 	</tr>
 	<tr>
-		<td>170</td>
+		<td>169</td>
 		<td>
 			<a href="https://github.com/Fabric047">
 				<img src="https://avatars.githubusercontent.com/u/157657298?s=72&u=b2f635301ed5c7cc4f91861e2dbbbcd831e84037&v=4" width="24" alt="Avatar of Fabric047"> Fabric047
@@ -2317,7 +2304,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>299</td>
 	</tr>
 	<tr>
-		<td>171</td>
+		<td>170</td>
 		<td>
 			<a href="https://github.com/ferreiraryan">
 				<img src="https://avatars.githubusercontent.com/u/159438882?s=72&u=28407352ddceb2362e9dddb91e4b376bd5ed5d52&v=4" width="24" alt="Avatar of ferreiraryan"> ferreiraryan
@@ -2330,7 +2317,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>299</td>
 	</tr>
 	<tr>
-		<td>172</td>
+		<td>171</td>
 		<td>
 			<a href="https://github.com/abengl">
 				<img src="https://avatars.githubusercontent.com/u/126703861?s=72&u=218e98b47d40d2b01e3f580bc2e077c989b38718&v=4" width="24" alt="Avatar of abengl"> abengl
@@ -2343,7 +2330,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>289</td>
 	</tr>
 	<tr>
-		<td>173</td>
+		<td>172</td>
 		<td>
 			<a href="https://github.com/JessicaMP">
 				<img src="https://avatars.githubusercontent.com/u/32301688?s=72&u=b55204c8fbb3734283228ec5d1f92bc6928b8cce&v=4" width="24" alt="Avatar of JessicaMP"> JessicaMP
@@ -2356,7 +2343,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>288</td>
 	</tr>
 	<tr>
-		<td>174</td>
+		<td>173</td>
 		<td>
 			<a href="https://github.com/ChrisChV">
 				<img src="https://avatars.githubusercontent.com/u/11827305?s=72&u=a083522bb52da3e237f36e46777d535a5b30af8c&v=4" width="24" alt="Avatar of ChrisChV"> ChrisChV
@@ -2369,7 +2356,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>286</td>
 	</tr>
 	<tr>
-		<td>175</td>
+		<td>174</td>
 		<td>
 			<a href="https://github.com/marco-soria">
 				<img src="https://avatars.githubusercontent.com/u/138739751?s=72&u=1c9e6266f3ca12cf7ab96f3f6ffca7f83e75b509&v=4" width="24" alt="Avatar of marco-soria"> marco-soria
@@ -2382,7 +2369,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>284</td>
 	</tr>
 	<tr>
-		<td>176</td>
+		<td>175</td>
 		<td>
 			<a href="https://github.com/olanaso">
 				<img src="https://avatars.githubusercontent.com/u/4493483?s=72&u=65bc0f9cb695ffadad1535471b730b9cb9127263&v=4" width="24" alt="Avatar of olanaso"> olanaso
@@ -2395,7 +2382,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>283</td>
 	</tr>
 	<tr>
-		<td>177</td>
+		<td>176</td>
 		<td>
 			<a href="https://github.com/valec3">
 				<img src="https://avatars.githubusercontent.com/u/95582067?s=72&u=b530ce5942fb9f50faf6d3c2fe5967b02fc2c639&v=4" width="24" alt="Avatar of valec3"> valec3
@@ -2408,7 +2395,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>282</td>
 	</tr>
 	<tr>
-		<td>178</td>
+		<td>177</td>
 		<td>
 			<a href="https://github.com/carlosdtn">
 				<img src="https://avatars.githubusercontent.com/u/54995804?s=72&u=235f3335c1e50d5aa1c919f6efbff8764a712eb9&v=4" width="24" alt="Avatar of carlosdtn"> carlosdtn
@@ -2421,7 +2408,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>282</td>
 	</tr>
 	<tr>
-		<td>179</td>
+		<td>178</td>
 		<td>
 			<a href="https://github.com/hexed-AAL1X">
 				<img src="https://avatars.githubusercontent.com/u/205622515?s=72&u=a1b2cbe28b2039b16c97429f74ca51b6c90f1b95&v=4" width="24" alt="Avatar of hexed-AAL1X"> hexed-AAL1X
@@ -2434,7 +2421,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>275</td>
 	</tr>
 	<tr>
-		<td>180</td>
+		<td>179</td>
 		<td>
 			<a href="https://github.com/nelson6e65">
 				<img src="https://avatars.githubusercontent.com/u/9272498?s=72&u=57d6f6f834bfe8edc2a5402f2d4e38eaef1734ea&v=4" width="24" alt="Avatar of nelson6e65"> nelson6e65
@@ -2447,7 +2434,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>273</td>
 	</tr>
 	<tr>
-		<td>181</td>
+		<td>180</td>
 		<td>
 			<a href="https://github.com/test0n3">
 				<img src="https://avatars.githubusercontent.com/u/47990946?s=72&u=fe815beca5eaa229ea789cf8dee5e8846d25cf29&v=4" width="24" alt="Avatar of test0n3"> test0n3
@@ -2457,6 +2444,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Arequipa, Perú</td>
+		<td>266</td>
+	</tr>
+	<tr>
+		<td>181</td>
+		<td>
+			<a href="https://github.com/kevinrodbe">
+				<img src="https://avatars.githubusercontent.com/u/7063261?s=72&u=31044c0879dce830a827dd736a1b2769d3c25752&v=4" width="24" alt="Avatar of kevinrodbe"> kevinrodbe
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#kevinrodbe">Copy rank badge</a><br/>
+			Kevin Rodríguez
+		</td>
+		<td>Kevinrodbe </td>
+		<td>No Twitter Username</td>
+		<td>Lima, Peru</td>
 		<td>265</td>
 	</tr>
 	<tr>
@@ -2501,19 +2501,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>185</td>
 		<td>
-			<a href="https://github.com/kevinrodbe">
-				<img src="https://avatars.githubusercontent.com/u/7063261?s=72&u=31044c0879dce830a827dd736a1b2769d3c25752&v=4" width="24" alt="Avatar of kevinrodbe"> kevinrodbe
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#kevinrodbe">Copy rank badge</a><br/>
-			Kevin Rodríguez
-		</td>
-		<td>Kevinrodbe </td>
-		<td>No Twitter Username</td>
-		<td>Lima, Peru</td>
-		<td>248</td>
-	</tr>
-	<tr>
-		<td>186</td>
-		<td>
 			<a href="https://github.com/bojorquezja">
 				<img src="https://avatars.githubusercontent.com/u/22382620?s=72&u=0ec8624a6f880feb29d0facb7130b060441644b3&v=4" width="24" alt="Avatar of bojorquezja"> bojorquezja
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#bojorquezja">Copy rank badge</a><br/>
@@ -2525,7 +2512,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>248</td>
 	</tr>
 	<tr>
-		<td>187</td>
+		<td>186</td>
 		<td>
 			<a href="https://github.com/jasp402">
 				<img src="https://avatars.githubusercontent.com/u/8978470?s=72&u=7c4bbc6b04304cb04fda7519b275398f0ebddbeb&v=4" width="24" alt="Avatar of jasp402"> jasp402
@@ -2538,7 +2525,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>247</td>
 	</tr>
 	<tr>
-		<td>188</td>
+		<td>187</td>
 		<td>
 			<a href="https://github.com/ambarja">
 				<img src="https://avatars.githubusercontent.com/u/23284899?s=72&u=96e654f3a9ca44f518ab6113e9a4023a90579432&v=4" width="24" alt="Avatar of ambarja"> ambarja
@@ -2551,7 +2538,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>246</td>
 	</tr>
 	<tr>
-		<td>189</td>
+		<td>188</td>
 		<td>
 			<a href="https://github.com/CodigoCristo">
 				<img src="https://avatars.githubusercontent.com/u/34531165?s=72&u=9a7faf092835e94532e975b91ca3b84610c11f04&v=4" width="24" alt="Avatar of CodigoCristo"> CodigoCristo
@@ -2561,10 +2548,10 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Personal </td>
 		<td>No Twitter Username</td>
 		<td>Peru</td>
-		<td>243</td>
+		<td>246</td>
 	</tr>
 	<tr>
-		<td>190</td>
+		<td>189</td>
 		<td>
 			<a href="https://github.com/wilsonvargas">
 				<img src="https://avatars.githubusercontent.com/u/22247447?s=72&u=d6c458d20da93cf656f2137c261dd4de8d6e3383&v=4" width="24" alt="Avatar of wilsonvargas"> wilsonvargas
@@ -2577,7 +2564,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>242</td>
 	</tr>
 	<tr>
-		<td>191</td>
+		<td>190</td>
 		<td>
 			<a href="https://github.com/rubenpazch">
 				<img src="https://avatars.githubusercontent.com/u/29420547?s=72&u=45852daabb428b8c0d2b9805ca48f8da3d9a3249&v=4" width="24" alt="Avatar of rubenpazch"> rubenpazch
@@ -2590,7 +2577,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>240</td>
 	</tr>
 	<tr>
-		<td>192</td>
+		<td>191</td>
 		<td>
 			<a href="https://github.com/hugoangeles0810">
 				<img src="https://avatars.githubusercontent.com/u/6182838?s=72&u=fc75a5c69f41aef533d6b13319ab8a2757a2971d&v=4" width="24" alt="Avatar of hugoangeles0810"> hugoangeles0810
@@ -2603,7 +2590,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>240</td>
 	</tr>
 	<tr>
-		<td>193</td>
+		<td>192</td>
 		<td>
 			<a href="https://github.com/ErickChacon">
 				<img src="https://avatars.githubusercontent.com/u/7862458?s=72&v=4" width="24" alt="Avatar of ErickChacon"> ErickChacon
@@ -2616,7 +2603,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>239</td>
 	</tr>
 	<tr>
-		<td>194</td>
+		<td>193</td>
 		<td>
 			<a href="https://github.com/lucasact4">
 				<img src="https://avatars.githubusercontent.com/u/99782517?s=72&u=875b9fbf06ef71dc339cacc01c829ebf22d12bee&v=4" width="24" alt="Avatar of lucasact4"> lucasact4
@@ -2629,7 +2616,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>239</td>
 	</tr>
 	<tr>
-		<td>195</td>
+		<td>194</td>
 		<td>
 			<a href="https://github.com/isdextre">
 				<img src="https://avatars.githubusercontent.com/u/111036169?s=72&u=c4ff162fc3eb9dd8f6ce4f96807ec3faedcf9c61&v=4" width="24" alt="Avatar of isdextre"> isdextre
@@ -2642,7 +2629,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>235</td>
 	</tr>
 	<tr>
-		<td>196</td>
+		<td>195</td>
 		<td>
 			<a href="https://github.com/purpesec">
 				<img src="https://avatars.githubusercontent.com/u/98774442?s=72&u=0a9354bfabef8008b084293ced0db45e8a38b478&v=4" width="24" alt="Avatar of purpesec"> purpesec
@@ -2655,7 +2642,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>234</td>
 	</tr>
 	<tr>
-		<td>197</td>
+		<td>196</td>
 		<td>
 			<a href="https://github.com/SebastianEPH">
 				<img src="https://avatars.githubusercontent.com/u/29019923?s=72&u=5b7fbbead0d00c1797e5f6592e3a0765b4e5f93d&v=4" width="24" alt="Avatar of SebastianEPH"> SebastianEPH
@@ -2668,7 +2655,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>233</td>
 	</tr>
 	<tr>
-		<td>198</td>
+		<td>197</td>
 		<td>
 			<a href="https://github.com/BracoZS">
 				<img src="https://avatars.githubusercontent.com/u/100613002?s=72&u=f94c9f975ad0477484744b850dccd7d20e625d4e&v=4" width="24" alt="Avatar of BracoZS"> BracoZS
@@ -2681,7 +2668,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>232</td>
 	</tr>
 	<tr>
-		<td>199</td>
+		<td>198</td>
 		<td>
 			<a href="https://github.com/Leonardomontesqui">
 				<img src="https://avatars.githubusercontent.com/u/159593938?s=72&u=804dd2a47f73d2678b9d71dc584d1fccd2ffb035&v=4" width="24" alt="Avatar of Leonardomontesqui"> Leonardomontesqui
@@ -2694,7 +2681,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>232</td>
 	</tr>
 	<tr>
-		<td>200</td>
+		<td>199</td>
 		<td>
 			<a href="https://github.com/Alvaro-Neyra">
 				<img src="https://avatars.githubusercontent.com/u/114025719?s=72&u=7ca7de6a13ee3a094d7532c0011531a07a03736b&v=4" width="24" alt="Avatar of Alvaro-Neyra"> Alvaro-Neyra
@@ -2707,7 +2694,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>231</td>
 	</tr>
 	<tr>
-		<td>201</td>
+		<td>200</td>
 		<td>
 			<a href="https://github.com/Jeyderht">
 				<img src="https://avatars.githubusercontent.com/u/58129681?s=72&u=48b85422a1bd420deeaba5864847807c57ab4b46&v=4" width="24" alt="Avatar of Jeyderht"> Jeyderht
@@ -2720,7 +2707,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>230</td>
 	</tr>
 	<tr>
-		<td>202</td>
+		<td>201</td>
 		<td>
 			<a href="https://github.com/JcOnSoftware">
 				<img src="https://avatars.githubusercontent.com/u/333062?s=72&u=adfb8df3087b51df4e34d8756355adc67d5f6fa1&v=4" width="24" alt="Avatar of JcOnSoftware"> JcOnSoftware
@@ -2733,7 +2720,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>229</td>
 	</tr>
 	<tr>
-		<td>203</td>
+		<td>202</td>
 		<td>
 			<a href="https://github.com/AllanSagastegui">
 				<img src="https://avatars.githubusercontent.com/u/136931515?s=72&u=c82d80e7170616ef5aee4024185969b8ccccbd78&v=4" width="24" alt="Avatar of AllanSagastegui"> AllanSagastegui
@@ -2746,7 +2733,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>224</td>
 	</tr>
 	<tr>
-		<td>204</td>
+		<td>203</td>
 		<td>
 			<a href="https://github.com/jamesrhurtado">
 				<img src="https://avatars.githubusercontent.com/u/52765268?s=72&u=c4497f2eb34414b94f352dca5875292038b3d7c8&v=4" width="24" alt="Avatar of jamesrhurtado"> jamesrhurtado
@@ -2757,6 +2744,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Twitter Username</td>
 		<td>Peru</td>
 		<td>220</td>
+	</tr>
+	<tr>
+		<td>204</td>
+		<td>
+			<a href="https://github.com/r3xakead0">
+				<img src="https://avatars.githubusercontent.com/u/152909?s=72&u=0c52a8f53e8ad6c002cd25fe32e30382e4189c2e&v=4" width="24" alt="Avatar of r3xakead0"> r3xakead0
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#r3xakead0">Copy rank badge</a><br/>
+			Afu Tse
+		</td>
+		<td>Chainiz </td>
+		<td>No Twitter Username</td>
+		<td>Lima, Peru</td>
+		<td>218</td>
 	</tr>
 	<tr>
 		<td>205</td>
@@ -2787,19 +2787,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>207</td>
 		<td>
-			<a href="https://github.com/r3xakead0">
-				<img src="https://avatars.githubusercontent.com/u/152909?s=72&u=0c52a8f53e8ad6c002cd25fe32e30382e4189c2e&v=4" width="24" alt="Avatar of r3xakead0"> r3xakead0
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#r3xakead0">Copy rank badge</a><br/>
-			Afu Tse
-		</td>
-		<td>Chainiz </td>
-		<td>No Twitter Username</td>
-		<td>Lima, Peru</td>
-		<td>217</td>
-	</tr>
-	<tr>
-		<td>208</td>
-		<td>
 			<a href="https://github.com/FrancoRosa">
 				<img src="https://avatars.githubusercontent.com/u/5665734?s=72&u=29eecd7cded7462582e30dddd3a3ac1117859ff2&v=4" width="24" alt="Avatar of FrancoRosa"> FrancoRosa
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#FrancoRosa">Copy rank badge</a><br/>
@@ -2811,7 +2798,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>213</td>
 	</tr>
 	<tr>
-		<td>209</td>
+		<td>208</td>
 		<td>
 			<a href="https://github.com/justin-A18">
 				<img src="https://avatars.githubusercontent.com/u/111537538?s=72&u=4aaf1b33bc7f2b80ba4391cec576843a9cf2efd1&v=4" width="24" alt="Avatar of justin-A18"> justin-A18
@@ -2824,7 +2811,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>211</td>
 	</tr>
 	<tr>
-		<td>210</td>
+		<td>209</td>
 		<td>
 			<a href="https://github.com/jlcorcuera">
 				<img src="https://avatars.githubusercontent.com/u/6625523?s=72&u=bfe1fdec1991d43440a8d4d46ff2a5dda8228516&v=4" width="24" alt="Avatar of jlcorcuera"> jlcorcuera
@@ -2837,7 +2824,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>209</td>
 	</tr>
 	<tr>
-		<td>211</td>
+		<td>210</td>
 		<td>
 			<a href="https://github.com/Scorpius86">
 				<img src="https://avatars.githubusercontent.com/u/13504293?s=72&u=f229410d8c38cdf92b48e6f703a4d91fdbd278da&v=4" width="24" alt="Avatar of Scorpius86"> Scorpius86
@@ -2850,7 +2837,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>209</td>
 	</tr>
 	<tr>
-		<td>212</td>
+		<td>211</td>
 		<td>
 			<a href="https://github.com/Anders87x">
 				<img src="https://avatars.githubusercontent.com/u/20407819?s=72&u=bc3f0b80c486e015ee34f9249e2b4a99a0aa7ea4&v=4" width="24" alt="Avatar of Anders87x"> Anders87x
@@ -2863,7 +2850,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>208</td>
 	</tr>
 	<tr>
-		<td>213</td>
+		<td>212</td>
 		<td>
 			<a href="https://github.com/piero-vic">
 				<img src="https://avatars.githubusercontent.com/u/71156605?s=72&u=f1cef541db6ab9fa4b32af3890a2a6038a6dc2dd&v=4" width="24" alt="Avatar of piero-vic"> piero-vic
@@ -2876,7 +2863,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>208</td>
 	</tr>
 	<tr>
-		<td>214</td>
+		<td>213</td>
 		<td>
 			<a href="https://github.com/NathaliaElen">
 				<img src="https://avatars.githubusercontent.com/u/90493304?s=72&u=43fd5965217f1a7f8f0af7458f683ea4f49d7818&v=4" width="24" alt="Avatar of NathaliaElen"> NathaliaElen
@@ -2889,7 +2876,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>208</td>
 	</tr>
 	<tr>
-		<td>215</td>
+		<td>214</td>
 		<td>
 			<a href="https://github.com/sagoyanfisic">
 				<img src="https://avatars.githubusercontent.com/u/2530782?s=72&u=8f59b422c5eb314d83c528d809f5b1330e5c18f5&v=4" width="24" alt="Avatar of sagoyanfisic"> sagoyanfisic
@@ -2902,7 +2889,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>204</td>
 	</tr>
 	<tr>
-		<td>216</td>
+		<td>215</td>
 		<td>
 			<a href="https://github.com/Salchichon057">
 				<img src="https://avatars.githubusercontent.com/u/102430662?s=72&u=66898a69cc6dae2dd0dcde4a3c5288c411b547e6&v=4" width="24" alt="Avatar of Salchichon057"> Salchichon057
@@ -2915,7 +2902,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>199</td>
 	</tr>
 	<tr>
-		<td>217</td>
+		<td>216</td>
 		<td>
 			<a href="https://github.com/gersongams">
 				<img src="https://avatars.githubusercontent.com/u/12853243?s=72&u=b818ca71a0d86df396549bdb13149577863be774&v=4" width="24" alt="Avatar of gersongams"> gersongams
@@ -2926,6 +2913,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Twitter Username</td>
 		<td>Lima - Perú</td>
 		<td>198</td>
+	</tr>
+	<tr>
+		<td>217</td>
+		<td>
+			<a href="https://github.com/programacionparaaprender">
+				<img src="https://avatars.githubusercontent.com/u/8290696?s=72&u=96ef84ddf158f25136e8b4163901e3fa2ada928a&v=4" width="24" alt="Avatar of programacionparaaprender"> programacionparaaprender
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#programacionparaaprender">Copy rank badge</a><br/>
+			Programación para aprender
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Cercado Lima - Lima - Perú </td>
+		<td>196</td>
 	</tr>
 	<tr>
 		<td>218</td>
@@ -2995,19 +2995,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>223</td>
 		<td>
-			<a href="https://github.com/programacionparaaprender">
-				<img src="https://avatars.githubusercontent.com/u/8290696?s=72&u=96ef84ddf158f25136e8b4163901e3fa2ada928a&v=4" width="24" alt="Avatar of programacionparaaprender"> programacionparaaprender
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#programacionparaaprender">Copy rank badge</a><br/>
-			Programación para aprender
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Cercado Lima - Lima - Perú </td>
-		<td>191</td>
-	</tr>
-	<tr>
-		<td>224</td>
-		<td>
 			<a href="https://github.com/CristianLlanos">
 				<img src="https://avatars.githubusercontent.com/u/6595277?s=72&u=1d957b531a816d7178075ce0c322605fc4c6f867&v=4" width="24" alt="Avatar of CristianLlanos"> CristianLlanos
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#CristianLlanos">Copy rank badge</a><br/>
@@ -3019,7 +3006,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>191</td>
 	</tr>
 	<tr>
-		<td>225</td>
+		<td>224</td>
 		<td>
 			<a href="https://github.com/Mitchell-Mirano">
 				<img src="https://avatars.githubusercontent.com/u/67351445?s=72&u=de95264a68938b869ab7369e80f321ab508de910&v=4" width="24" alt="Avatar of Mitchell-Mirano"> Mitchell-Mirano
@@ -3032,7 +3019,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>191</td>
 	</tr>
 	<tr>
-		<td>226</td>
+		<td>225</td>
 		<td>
 			<a href="https://github.com/chrisllontop">
 				<img src="https://avatars.githubusercontent.com/u/30430879?s=72&u=d2a086061d29d63315d0a71633bedc29981d443c&v=4" width="24" alt="Avatar of chrisllontop"> chrisllontop
@@ -3045,7 +3032,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>188</td>
 	</tr>
 	<tr>
-		<td>227</td>
+		<td>226</td>
 		<td>
 			<a href="https://github.com/zodiacfireworks">
 				<img src="https://avatars.githubusercontent.com/u/4976355?s=72&u=a6273492d72379c9b0167b6c45bc55252a9fe8d4&v=4" width="24" alt="Avatar of zodiacfireworks"> zodiacfireworks
@@ -3058,7 +3045,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>185</td>
 	</tr>
 	<tr>
-		<td>228</td>
+		<td>227</td>
 		<td>
 			<a href="https://github.com/atejada">
 				<img src="https://avatars.githubusercontent.com/u/1071110?s=72&u=2003336e2d42a7f4fff3b4f96be1915b967f75d8&v=4" width="24" alt="Avatar of atejada"> atejada
@@ -3071,7 +3058,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>182</td>
 	</tr>
 	<tr>
-		<td>229</td>
+		<td>228</td>
 		<td>
 			<a href="https://github.com/victorlunam">
 				<img src="https://avatars.githubusercontent.com/u/98234382?s=72&u=d19fcbd2f45d1d8af7aec8a9b03e2779bc9083d1&v=4" width="24" alt="Avatar of victorlunam"> victorlunam
@@ -3084,7 +3071,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>182</td>
 	</tr>
 	<tr>
-		<td>230</td>
+		<td>229</td>
 		<td>
 			<a href="https://github.com/TechAtlasDev">
 				<img src="https://avatars.githubusercontent.com/u/156117774?s=72&u=d7726f34eb39ac1c63b168c3eaeb072f624a1f1a&v=4" width="24" alt="Avatar of TechAtlasDev"> TechAtlasDev
@@ -3097,7 +3084,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>181</td>
 	</tr>
 	<tr>
-		<td>231</td>
+		<td>230</td>
 		<td>
 			<a href="https://github.com/georgegiosue">
 				<img src="https://avatars.githubusercontent.com/u/71612750?s=72&u=022a8d0f37eaf979ef0bf520a33f40c405ed3227&v=4" width="24" alt="Avatar of georgegiosue"> georgegiosue
@@ -3110,7 +3097,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>177</td>
 	</tr>
 	<tr>
-		<td>232</td>
+		<td>231</td>
 		<td>
 			<a href="https://github.com/danidelgadoz">
 				<img src="https://avatars.githubusercontent.com/u/12280427?s=72&u=3d139f8b91f3bffae530f5873a44da3d4d1833d9&v=4" width="24" alt="Avatar of danidelgadoz"> danidelgadoz
@@ -3121,6 +3108,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td><a href="https://twitter.com/danidelgadoz">danidelgadoz</a></td>
 		<td>Lima, Perú</td>
 		<td>174</td>
+	</tr>
+	<tr>
+		<td>232</td>
+		<td>
+			<a href="https://github.com/Rotvie">
+				<img src="https://avatars.githubusercontent.com/u/76816272?s=72&u=1c21b6fe4612e91fdbfeed4466eb68d6aac69e83&v=4" width="24" alt="Avatar of Rotvie"> Rotvie
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#Rotvie">Copy rank badge</a><br/>
+			Ricardo Huaman
+		</td>
+		<td>Bcp </td>
+		<td><a href="https://twitter.com/rotvie">rotvie</a></td>
+		<td>Peru</td>
+		<td>173</td>
 	</tr>
 	<tr>
 		<td>233</td>
@@ -3151,19 +3151,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>235</td>
 		<td>
-			<a href="https://github.com/Rotvie">
-				<img src="https://avatars.githubusercontent.com/u/76816272?s=72&u=1c21b6fe4612e91fdbfeed4466eb68d6aac69e83&v=4" width="24" alt="Avatar of Rotvie"> Rotvie
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#Rotvie">Copy rank badge</a><br/>
-			Ricardo Huaman
-		</td>
-		<td>Bcp </td>
-		<td><a href="https://twitter.com/rotvie">rotvie</a></td>
-		<td>Peru</td>
-		<td>169</td>
-	</tr>
-	<tr>
-		<td>236</td>
-		<td>
 			<a href="https://github.com/emmanuelbarturen">
 				<img src="https://avatars.githubusercontent.com/u/11076563?s=72&u=3908b8d57c14c73a93135d82d536b1b9a00937a4&v=4" width="24" alt="Avatar of emmanuelbarturen"> emmanuelbarturen
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#emmanuelbarturen">Copy rank badge</a><br/>
@@ -3175,7 +3162,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>169</td>
 	</tr>
 	<tr>
-		<td>237</td>
+		<td>236</td>
 		<td>
 			<a href="https://github.com/jairzinhosantos">
 				<img src="https://avatars.githubusercontent.com/u/78168305?s=72&u=5a17dd4db3982e343089eac4a1ee87b34add0f3b&v=4" width="24" alt="Avatar of jairzinhosantos"> jairzinhosantos
@@ -3188,7 +3175,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>167</td>
 	</tr>
 	<tr>
-		<td>238</td>
+		<td>237</td>
 		<td>
 			<a href="https://github.com/Jose-pe">
 				<img src="https://avatars.githubusercontent.com/u/88926388?s=72&u=99cdf1e72909599d3766c51a739ea787fb2fd2a4&v=4" width="24" alt="Avatar of Jose-pe"> Jose-pe
@@ -3201,7 +3188,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>163</td>
 	</tr>
 	<tr>
-		<td>239</td>
+		<td>238</td>
 		<td>
 			<a href="https://github.com/jeguns">
 				<img src="https://avatars.githubusercontent.com/u/43099973?s=72&u=ae795b72043134d12041d2658fb9aa915d35c869&v=4" width="24" alt="Avatar of jeguns"> jeguns
@@ -3214,7 +3201,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>163</td>
 	</tr>
 	<tr>
-		<td>240</td>
+		<td>239</td>
 		<td>
 			<a href="https://github.com/luisBazanDev">
 				<img src="https://avatars.githubusercontent.com/u/99089018?s=72&u=27c2d513352182d96756455d5009ba3ea5a24715&v=4" width="24" alt="Avatar of luisBazanDev"> luisBazanDev
@@ -3225,6 +3212,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Twitter Username</td>
 		<td>Peru</td>
 		<td>163</td>
+	</tr>
+	<tr>
+		<td>240</td>
+		<td>
+			<a href="https://github.com/salasjimenez">
+				<img src="https://avatars.githubusercontent.com/u/119392017?s=72&u=48fd6e758cb9313bf50a7dcd1dfde02abe304300&v=4" width="24" alt="Avatar of salasjimenez"> salasjimenez
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#salasjimenez">Copy rank badge</a><br/>
+			JP SALAS JIMENEZ
+		</td>
+		<td>Elomux </td>
+		<td>No Twitter Username</td>
+		<td>Chiclayo</td>
+		<td>159</td>
 	</tr>
 	<tr>
 		<td>241</td>
@@ -3268,19 +3268,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>244</td>
 		<td>
-			<a href="https://github.com/salasjimenez">
-				<img src="https://avatars.githubusercontent.com/u/119392017?s=72&u=48fd6e758cb9313bf50a7dcd1dfde02abe304300&v=4" width="24" alt="Avatar of salasjimenez"> salasjimenez
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#salasjimenez">Copy rank badge</a><br/>
-			JP SALAS JIMENEZ
-		</td>
-		<td>Elomux </td>
-		<td>No Twitter Username</td>
-		<td>Chiclayo</td>
-		<td>157</td>
-	</tr>
-	<tr>
-		<td>245</td>
-		<td>
 			<a href="https://github.com/BryanOnKeys">
 				<img src="https://avatars.githubusercontent.com/u/201409645?s=72&u=afb0ac5273a04508b3940ad6637561b837f8f96d&v=4" width="24" alt="Avatar of BryanOnKeys"> BryanOnKeys
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#BryanOnKeys">Copy rank badge</a><br/>
@@ -3292,7 +3279,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>156</td>
 	</tr>
 	<tr>
-		<td>246</td>
+		<td>245</td>
 		<td>
 			<a href="https://github.com/DanielCamarena">
 				<img src="https://avatars.githubusercontent.com/u/18169352?s=72&u=36476904aee6e20a8904241547b33ad409f38bde&v=4" width="24" alt="Avatar of DanielCamarena"> DanielCamarena
@@ -3303,6 +3290,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td><a href="https://twitter.com/danielcamarenap">danielcamarenap</a></td>
 		<td>Lima, Perú</td>
 		<td>156</td>
+	</tr>
+	<tr>
+		<td>246</td>
+		<td>
+			<a href="https://github.com/lsaldanach">
+				<img src="https://avatars.githubusercontent.com/u/282051213?s=72&u=54cc3411e7df007f525591190f6a1d4127d06199&v=4" width="24" alt="Avatar of lsaldanach"> lsaldanach
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#lsaldanach">Copy rank badge</a><br/>
+			Leonardo Saldaña
+		</td>
+		<td>Neos Linx </td>
+		<td>No Twitter Username</td>
+		<td>Lima, Peru</td>
+		<td>154</td>
 	</tr>
 	<tr>
 		<td>247</td>
@@ -3424,19 +3424,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>256</td>
 		<td>
-			<a href="https://github.com/lsaldanach">
-				<img src="https://avatars.githubusercontent.com/u/282051213?s=72&u=54cc3411e7df007f525591190f6a1d4127d06199&v=4" width="24" alt="Avatar of lsaldanach"> lsaldanach
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#lsaldanach">Copy rank badge</a><br/>
-			Leonardo Saldaña
-		</td>
-		<td>Neos Linx </td>
-		<td>No Twitter Username</td>
-		<td>Lima, Peru</td>
-		<td>146</td>
-	</tr>
-	<tr>
-		<td>257</td>
-		<td>
 			<a href="https://github.com/blurrybytez">
 				<img src="https://avatars.githubusercontent.com/u/173845338?s=72&u=b8b29e5ef7b5b662266d29becb19af729515a79c&v=4" width="24" alt="Avatar of blurrybytez"> blurrybytez
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#blurrybytez">Copy rank badge</a><br/>
@@ -3448,7 +3435,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>146</td>
 	</tr>
 	<tr>
-		<td>258</td>
+		<td>257</td>
 		<td>
 			<a href="https://github.com/JaquelineRocio">
 				<img src="https://avatars.githubusercontent.com/u/67769601?s=72&u=c700a796fb12e47c6ae44fbfcf4fd74c181cdd1a&v=4" width="24" alt="Avatar of JaquelineRocio"> JaquelineRocio
@@ -3461,7 +3448,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>142</td>
 	</tr>
 	<tr>
-		<td>259</td>
+		<td>258</td>
 		<td>
 			<a href="https://github.com/mateusfreira">
 				<img src="https://avatars.githubusercontent.com/u/234049?s=72&u=c85e61f23d48ba4fef5b25952d1a7be5c7bd2b9b&v=4" width="24" alt="Avatar of mateusfreira"> mateusfreira
@@ -3471,10 +3458,10 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>@vidadiagnostics  </td>
 		<td><a href="https://twitter.com/mateusfreira">mateusfreira</a></td>
 		<td>Nova Lima, MG, brazil</td>
-		<td>139</td>
+		<td>141</td>
 	</tr>
 	<tr>
-		<td>260</td>
+		<td>259</td>
 		<td>
 			<a href="https://github.com/GMPH2007">
 				<img src="https://avatars.githubusercontent.com/u/182450874?s=72&u=b8bdd82c9affa3c7d8df0486defa0305c869a325&v=4" width="24" alt="Avatar of GMPH2007"> GMPH2007
@@ -3487,7 +3474,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>138</td>
 	</tr>
 	<tr>
-		<td>261</td>
+		<td>260</td>
 		<td>
 			<a href="https://github.com/Nekolas777">
 				<img src="https://avatars.githubusercontent.com/u/120282675?s=72&u=b0f6fd25af32858a0cfc63c2e0f971b640969d88&v=4" width="24" alt="Avatar of Nekolas777"> Nekolas777
@@ -3500,7 +3487,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>137</td>
 	</tr>
 	<tr>
-		<td>262</td>
+		<td>261</td>
 		<td>
 			<a href="https://github.com/ByJuanDiego">
 				<img src="https://avatars.githubusercontent.com/u/79115974?s=72&u=8f276488268862b4ecf46108f14d7f5869936d46&v=4" width="24" alt="Avatar of ByJuanDiego"> ByJuanDiego
@@ -3513,7 +3500,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>136</td>
 	</tr>
 	<tr>
-		<td>263</td>
+		<td>262</td>
 		<td>
 			<a href="https://github.com/fvalverdeu">
 				<img src="https://avatars.githubusercontent.com/u/36082218?s=72&u=4730527cbd2c36404d90750945db64f432b38810&v=4" width="24" alt="Avatar of fvalverdeu"> fvalverdeu
@@ -3522,6 +3509,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		</td>
 		<td>Tcs </td>
 		<td><a href="https://twitter.com/fvalverdeu">fvalverdeu</a></td>
+		<td>Lima, Perú</td>
+		<td>136</td>
+	</tr>
+	<tr>
+		<td>263</td>
+		<td>
+			<a href="https://github.com/FernanApps">
+				<img src="https://avatars.githubusercontent.com/u/31860002?s=72&u=d40c8c0fc13fe54cba215a1d726d69e398f609ce&v=4" width="24" alt="Avatar of FernanApps"> FernanApps
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#FernanApps">Copy rank badge</a><br/>
+			Luis Fernando 
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
 		<td>Lima, Perú</td>
 		<td>136</td>
 	</tr>
@@ -3554,6 +3554,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>266</td>
 		<td>
+			<a href="https://github.com/jaime-olivares">
+				<img src="https://avatars.githubusercontent.com/u/6194083?s=72&u=aa712618b81ca827d1fda6b62847ac377a002969&v=4" width="24" alt="Avatar of jaime-olivares"> jaime-olivares
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#jaime-olivares">Copy rank badge</a><br/>
+			Jaime Olivares
+		</td>
+		<td>Efferent, Inc. </td>
+		<td>No Twitter Username</td>
+		<td>Lima, Peru</td>
+		<td>131</td>
+	</tr>
+	<tr>
+		<td>267</td>
+		<td>
 			<a href="https://github.com/lbenitesanchez">
 				<img src="https://avatars.githubusercontent.com/u/3286792?s=72&v=4" width="24" alt="Avatar of lbenitesanchez"> lbenitesanchez
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#lbenitesanchez">Copy rank badge</a><br/>
@@ -3565,7 +3578,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>131</td>
 	</tr>
 	<tr>
-		<td>267</td>
+		<td>268</td>
 		<td>
 			<a href="https://github.com/KhanMaytok">
 				<img src="https://avatars.githubusercontent.com/u/5711547?s=72&u=fc160f1cafcb709179dd39b9c160219d4097d8e6&v=4" width="24" alt="Avatar of KhanMaytok"> KhanMaytok
@@ -3578,7 +3591,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>128</td>
 	</tr>
 	<tr>
-		<td>268</td>
+		<td>269</td>
 		<td>
 			<a href="https://github.com/Arelizoyarce">
 				<img src="https://avatars.githubusercontent.com/u/98667463?s=72&u=0944f13b976afd3cc9224733c0fab266731283af&v=4" width="24" alt="Avatar of Arelizoyarce"> Arelizoyarce
@@ -3591,7 +3604,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>128</td>
 	</tr>
 	<tr>
-		<td>269</td>
+		<td>270</td>
 		<td>
 			<a href="https://github.com/merunga">
 				<img src="https://avatars.githubusercontent.com/u/211721?s=72&v=4" width="24" alt="Avatar of merunga"> merunga
@@ -3604,7 +3617,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>127</td>
 	</tr>
 	<tr>
-		<td>270</td>
+		<td>271</td>
 		<td>
 			<a href="https://github.com/desdelinux">
 				<img src="https://avatars.githubusercontent.com/u/50924836?s=72&u=3cc2799ef2d1d4ad6adccb5047d6a04ef1a6059e&v=4" width="24" alt="Avatar of desdelinux"> desdelinux
@@ -3617,7 +3630,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>126</td>
 	</tr>
 	<tr>
-		<td>271</td>
+		<td>272</td>
 		<td>
 			<a href="https://github.com/darkJCdark">
 				<img src="https://avatars.githubusercontent.com/u/132624009?s=72&u=44b7ba1a288c3514846bd06203ca28d6d1aca84d&v=4" width="24" alt="Avatar of darkJCdark"> darkJCdark
@@ -3630,7 +3643,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>126</td>
 	</tr>
 	<tr>
-		<td>272</td>
+		<td>273</td>
 		<td>
 			<a href="https://github.com/donatto22">
 				<img src="https://avatars.githubusercontent.com/u/68967448?s=72&u=65a6d225bfd5a54f811c680aeae87355757efa39&v=4" width="24" alt="Avatar of donatto22"> donatto22
@@ -3643,7 +3656,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>126</td>
 	</tr>
 	<tr>
-		<td>273</td>
+		<td>274</td>
 		<td>
 			<a href="https://github.com/B00H0O">
 				<img src="https://avatars.githubusercontent.com/u/259441014?s=72&u=2af43e585650b567378dc4688906884bb0cc0551&v=4" width="24" alt="Avatar of B00H0O"> B00H0O
@@ -3656,7 +3669,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>123</td>
 	</tr>
 	<tr>
-		<td>274</td>
+		<td>275</td>
 		<td>
 			<a href="https://github.com/brimanz">
 				<img src="https://avatars.githubusercontent.com/u/67530609?s=72&u=52524e6ecbd08bfc85774e0cd0e7a7fd371b9b01&v=4" width="24" alt="Avatar of brimanz"> brimanz
@@ -3669,7 +3682,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>122</td>
 	</tr>
 	<tr>
-		<td>275</td>
+		<td>276</td>
 		<td>
 			<a href="https://github.com/gastonrodrig">
 				<img src="https://avatars.githubusercontent.com/u/113137162?s=72&u=d78c1ad18312091290e9706eebdb035b83e0bad4&v=4" width="24" alt="Avatar of gastonrodrig"> gastonrodrig
@@ -3682,7 +3695,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>121</td>
 	</tr>
 	<tr>
-		<td>276</td>
+		<td>277</td>
 		<td>
 			<a href="https://github.com/fortepc">
 				<img src="https://avatars.githubusercontent.com/u/26149601?s=72&v=4" width="24" alt="Avatar of fortepc"> fortepc
@@ -3695,7 +3708,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>121</td>
 	</tr>
 	<tr>
-		<td>277</td>
+		<td>278</td>
 		<td>
 			<a href="https://github.com/2003scott">
 				<img src="https://avatars.githubusercontent.com/u/99587513?s=72&u=dda088df694c542f5de6cf50871e0eca116f9f9d&v=4" width="24" alt="Avatar of 2003scott"> 2003scott
@@ -3708,7 +3721,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>120</td>
 	</tr>
 	<tr>
-		<td>278</td>
+		<td>279</td>
 		<td>
 			<a href="https://github.com/cesarmayta">
 				<img src="https://avatars.githubusercontent.com/u/29237807?s=72&u=a9171c47ab998358f0af8392bf7948e417c2e10e&v=4" width="24" alt="Avatar of cesarmayta"> cesarmayta
@@ -3721,7 +3734,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>119</td>
 	</tr>
 	<tr>
-		<td>279</td>
+		<td>280</td>
 		<td>
 			<a href="https://github.com/wilberbecerra">
 				<img src="https://avatars.githubusercontent.com/u/171901521?s=72&u=e2d2ccd31e31df09c271d4c06a4d33a5dd116fee&v=4" width="24" alt="Avatar of wilberbecerra"> wilberbecerra
@@ -3734,7 +3747,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>119</td>
 	</tr>
 	<tr>
-		<td>280</td>
+		<td>281</td>
 		<td>
 			<a href="https://github.com/aghersidev">
 				<img src="https://avatars.githubusercontent.com/u/150633334?s=72&u=f16781186cac62c1383c5671c7682a972cff9c6b&v=4" width="24" alt="Avatar of aghersidev"> aghersidev
@@ -3747,7 +3760,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>116</td>
 	</tr>
 	<tr>
-		<td>281</td>
+		<td>282</td>
 		<td>
 			<a href="https://github.com/FranchescaF">
 				<img src="https://avatars.githubusercontent.com/u/91752709?s=72&u=c9f3e36db6c58cdd6b2d80332af755d6189017b5&v=4" width="24" alt="Avatar of FranchescaF"> FranchescaF
@@ -3760,7 +3773,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>116</td>
 	</tr>
 	<tr>
-		<td>282</td>
+		<td>283</td>
 		<td>
 			<a href="https://github.com/Miguel080902">
 				<img src="https://avatars.githubusercontent.com/u/109547479?s=72&u=f03d77898b784e577d71a5a8a51fd7aa85f4cbb4&v=4" width="24" alt="Avatar of Miguel080902"> Miguel080902
@@ -3773,7 +3786,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>116</td>
 	</tr>
 	<tr>
-		<td>283</td>
+		<td>284</td>
 		<td>
 			<a href="https://github.com/dianaclabel">
 				<img src="https://avatars.githubusercontent.com/u/67984989?s=72&u=36c5ee5dc57336395898b82fc1e63d117a3cf80b&v=4" width="24" alt="Avatar of dianaclabel"> dianaclabel
@@ -3786,7 +3799,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>115</td>
 	</tr>
 	<tr>
-		<td>284</td>
+		<td>285</td>
 		<td>
 			<a href="https://github.com/patrickkdev">
 				<img src="https://avatars.githubusercontent.com/u/115599753?s=72&u=655611b04844a6df9f0beb8e63f936b3232afdcf&v=4" width="24" alt="Avatar of patrickkdev"> patrickkdev
@@ -3799,20 +3812,20 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>114</td>
 	</tr>
 	<tr>
-		<td>285</td>
+		<td>286</td>
 		<td>
-			<a href="https://github.com/VictorFernandez1006">
-				<img src="https://avatars.githubusercontent.com/u/26204625?s=72&u=53b6465c6c22e2ff9e6b0b4a9b60fc872f1f1b36&v=4" width="24" alt="Avatar of VictorFernandez1006"> VictorFernandez1006
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#VictorFernandez1006">Copy rank badge</a><br/>
-			Victor
+			<a href="https://github.com/pieropr2k">
+				<img src="https://avatars.githubusercontent.com/u/75139358?s=72&u=6709bb778e0915ab11550447ab3d20454e1cb757&v=4" width="24" alt="Avatar of pieropr2k"> pieropr2k
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#pieropr2k">Copy rank badge</a><br/>
+			Piero PR
 		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td>Stem.pe </td>
+		<td><a href="https://twitter.com/ppr2k">ppr2k</a></td>
 		<td>Lima, Perú</td>
 		<td>114</td>
 	</tr>
 	<tr>
-		<td>286</td>
+		<td>287</td>
 		<td>
 			<a href="https://github.com/kellyfabiolafc">
 				<img src="https://avatars.githubusercontent.com/u/121985012?s=72&u=6dad096af1ad2b1e0158ed571f4a24578d2105ae&v=4" width="24" alt="Avatar of kellyfabiolafc"> kellyfabiolafc
@@ -3825,7 +3838,20 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>113</td>
 	</tr>
 	<tr>
-		<td>287</td>
+		<td>288</td>
+		<td>
+			<a href="https://github.com/VictorFernandez1006">
+				<img src="https://avatars.githubusercontent.com/u/26204625?s=72&u=53b6465c6c22e2ff9e6b0b4a9b60fc872f1f1b36&v=4" width="24" alt="Avatar of VictorFernandez1006"> VictorFernandez1006
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#VictorFernandez1006">Copy rank badge</a><br/>
+			Victor
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lima, Perú</td>
+		<td>113</td>
+	</tr>
+	<tr>
+		<td>289</td>
 		<td>
 			<a href="https://github.com/collectivecloudperu">
 				<img src="https://avatars.githubusercontent.com/u/11830789?s=72&u=0067844ef4ee39c3d2ff2e255d12973cfba1cd3e&v=4" width="24" alt="Avatar of collectivecloudperu"> collectivecloudperu
@@ -3838,7 +3864,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>112</td>
 	</tr>
 	<tr>
-		<td>288</td>
+		<td>290</td>
 		<td>
 			<a href="https://github.com/nopitown">
 				<img src="https://avatars.githubusercontent.com/u/39603392?s=72&u=faaa8a03676d8d03e36ea5b6ea9a95a573663243&v=4" width="24" alt="Avatar of nopitown"> nopitown
@@ -3851,7 +3877,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>112</td>
 	</tr>
 	<tr>
-		<td>289</td>
+		<td>291</td>
 		<td>
 			<a href="https://github.com/jersson">
 				<img src="https://avatars.githubusercontent.com/u/1452411?s=72&u=9da32b94d0b6c7502b70abf4f8d92211e7c1fddb&v=4" width="24" alt="Avatar of jersson"> jersson
@@ -3864,7 +3890,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>112</td>
 	</tr>
 	<tr>
-		<td>290</td>
+		<td>292</td>
 		<td>
 			<a href="https://github.com/soymichaelpacheco">
 				<img src="https://avatars.githubusercontent.com/u/85034795?s=72&u=a11803641b1383fd1e80a3dbdf6914dc4879bad9&v=4" width="24" alt="Avatar of soymichaelpacheco"> soymichaelpacheco
@@ -3877,20 +3903,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>111</td>
 	</tr>
 	<tr>
-		<td>291</td>
-		<td>
-			<a href="https://github.com/pieropr2k">
-				<img src="https://avatars.githubusercontent.com/u/75139358?s=72&u=6709bb778e0915ab11550447ab3d20454e1cb757&v=4" width="24" alt="Avatar of pieropr2k"> pieropr2k
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#pieropr2k">Copy rank badge</a><br/>
-			Piero PR
-		</td>
-		<td>Stem.pe </td>
-		<td><a href="https://twitter.com/ppr2k">ppr2k</a></td>
-		<td>Lima, Perú</td>
-		<td>111</td>
-	</tr>
-	<tr>
-		<td>292</td>
+		<td>293</td>
 		<td>
 			<a href="https://github.com/danieibazgc">
 				<img src="https://avatars.githubusercontent.com/u/146491331?s=72&u=66230d105e2a20e6acf6e646ccfae9fa4349e645&v=4" width="24" alt="Avatar of danieibazgc"> danieibazgc
@@ -3903,7 +3916,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>111</td>
 	</tr>
 	<tr>
-		<td>293</td>
+		<td>294</td>
 		<td>
 			<a href="https://github.com/mateonoel2">
 				<img src="https://avatars.githubusercontent.com/u/39866695?s=72&u=08e7cb71f5cca9386c2a38838da7777caa5fdde6&v=4" width="24" alt="Avatar of mateonoel2"> mateonoel2
@@ -3916,7 +3929,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>110</td>
 	</tr>
 	<tr>
-		<td>294</td>
+		<td>295</td>
 		<td>
 			<a href="https://github.com/lefcgis">
 				<img src="https://avatars.githubusercontent.com/u/13573242?s=72&u=0c232aa45c08ed13b1265d7e1e30186cfd53f8b6&v=4" width="24" alt="Avatar of lefcgis"> lefcgis
@@ -3929,7 +3942,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>110</td>
 	</tr>
 	<tr>
-		<td>295</td>
+		<td>296</td>
 		<td>
 			<a href="https://github.com/GorkyFlorez">
 				<img src="https://avatars.githubusercontent.com/u/83134240?s=72&u=31d45947f23f066bae03da390c47e8b5ebfee0ca&v=4" width="24" alt="Avatar of GorkyFlorez"> GorkyFlorez
@@ -3942,7 +3955,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>109</td>
 	</tr>
 	<tr>
-		<td>296</td>
+		<td>297</td>
 		<td>
 			<a href="https://github.com/JonathanRosasV">
 				<img src="https://avatars.githubusercontent.com/u/127298565?s=72&u=87a9e485690691cb218dd882b4c59f46da036d1f&v=4" width="24" alt="Avatar of JonathanRosasV"> JonathanRosasV
@@ -3955,7 +3968,20 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>109</td>
 	</tr>
 	<tr>
-		<td>297</td>
+		<td>298</td>
+		<td>
+			<a href="https://github.com/storres20">
+				<img src="https://avatars.githubusercontent.com/u/81504385?s=72&u=0cab869b8d477154509f494f3af83258b8c0ed88&v=4" width="24" alt="Avatar of storres20"> storres20
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#storres20">Copy rank badge</a><br/>
+			Italo Lon kan
+		</td>
+		<td>Full-stack Web Developer </td>
+		<td>No Twitter Username</td>
+		<td>PERU</td>
+		<td>108</td>
+	</tr>
+	<tr>
+		<td>299</td>
 		<td>
 			<a href="https://github.com/margaZM">
 				<img src="https://avatars.githubusercontent.com/u/78278982?s=72&u=c5b8331edd51935c66a0aed4301400e978d98900&v=4" width="24" alt="Avatar of margaZM"> margaZM
@@ -3968,7 +3994,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>108</td>
 	</tr>
 	<tr>
-		<td>298</td>
+		<td>300</td>
 		<td>
 			<a href="https://github.com/jesus-canales">
 				<img src="https://avatars.githubusercontent.com/u/177686251?s=72&u=bf6920081487fca21b727e2fd7d4430891c1e1fd&v=4" width="24" alt="Avatar of jesus-canales"> jesus-canales
@@ -3981,7 +4007,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>107</td>
 	</tr>
 	<tr>
-		<td>299</td>
+		<td>301</td>
 		<td>
 			<a href="https://github.com/SkivaDev">
 				<img src="https://avatars.githubusercontent.com/u/104272287?s=72&u=9f82b1d6594d8ea9292b4d033202e85c51c3ff08&v=4" width="24" alt="Avatar of SkivaDev"> SkivaDev
@@ -3994,7 +4020,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>106</td>
 	</tr>
 	<tr>
-		<td>300</td>
+		<td>302</td>
 		<td>
 			<a href="https://github.com/dalessandro07">
 				<img src="https://avatars.githubusercontent.com/u/89921531?s=72&u=056980d11ff3608462d815e40ec5a0c249ade6ba&v=4" width="24" alt="Avatar of dalessandro07"> dalessandro07
@@ -4007,7 +4033,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>106</td>
 	</tr>
 	<tr>
-		<td>301</td>
+		<td>303</td>
 		<td>
 			<a href="https://github.com/fericell2909">
 				<img src="https://avatars.githubusercontent.com/u/5255269?s=72&u=62d55e89a439a938f8e4e606f43ad223e1f0bd2f&v=4" width="24" alt="Avatar of fericell2909"> fericell2909
@@ -4020,20 +4046,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>106</td>
 	</tr>
 	<tr>
-		<td>302</td>
-		<td>
-			<a href="https://github.com/storres20">
-				<img src="https://avatars.githubusercontent.com/u/81504385?s=72&u=0cab869b8d477154509f494f3af83258b8c0ed88&v=4" width="24" alt="Avatar of storres20"> storres20
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#storres20">Copy rank badge</a><br/>
-			Italo Lon kan
-		</td>
-		<td>Full-stack Web Developer </td>
-		<td>No Twitter Username</td>
-		<td>PERU</td>
-		<td>105</td>
-	</tr>
-	<tr>
-		<td>303</td>
+		<td>304</td>
 		<td>
 			<a href="https://github.com/Dav082004">
 				<img src="https://avatars.githubusercontent.com/u/73320918?s=72&u=aa778b13c8fd638a62a688ab63db9a254cc5a66c&v=4" width="24" alt="Avatar of Dav082004"> Dav082004
@@ -4046,7 +4059,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>105</td>
 	</tr>
 	<tr>
-		<td>304</td>
+		<td>305</td>
 		<td>
 			<a href="https://github.com/ELECTROALL">
 				<img src="https://avatars.githubusercontent.com/u/40478271?s=72&u=eea3ca8b3a5a8ede81a20b9dd2b4a5b6212c99c7&v=4" width="24" alt="Avatar of ELECTROALL"> ELECTROALL
@@ -4059,7 +4072,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>104</td>
 	</tr>
 	<tr>
-		<td>305</td>
+		<td>306</td>
 		<td>
 			<a href="https://github.com/Jeremitc">
 				<img src="https://avatars.githubusercontent.com/u/115769418?s=72&u=5e445b2a8a9954f33349b0ec28d4e47472a79859&v=4" width="24" alt="Avatar of Jeremitc"> Jeremitc
@@ -4072,7 +4085,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>104</td>
 	</tr>
 	<tr>
-		<td>306</td>
+		<td>307</td>
 		<td>
 			<a href="https://github.com/Jonathan03R">
 				<img src="https://avatars.githubusercontent.com/u/94868507?s=72&u=42afed3c760ca82c9368a6dbdae6fd0055d2e43c&v=4" width="24" alt="Avatar of Jonathan03R"> Jonathan03R
@@ -4085,7 +4098,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>104</td>
 	</tr>
 	<tr>
-		<td>307</td>
+		<td>308</td>
 		<td>
 			<a href="https://github.com/devjoca">
 				<img src="https://avatars.githubusercontent.com/u/5117647?s=72&u=566aeace5637748e048f1aebd86bb66cdda8f68c&v=4" width="24" alt="Avatar of devjoca"> devjoca
@@ -4098,7 +4111,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>103</td>
 	</tr>
 	<tr>
-		<td>308</td>
+		<td>309</td>
 		<td>
 			<a href="https://github.com/MistyBlunch">
 				<img src="https://avatars.githubusercontent.com/u/29315728?s=72&u=568cf776f9297b70243e67bf02f0fe3cd2d35965&v=4" width="24" alt="Avatar of MistyBlunch"> MistyBlunch
@@ -4111,7 +4124,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>102</td>
 	</tr>
 	<tr>
-		<td>309</td>
+		<td>310</td>
 		<td>
 			<a href="https://github.com/condef5">
 				<img src="https://avatars.githubusercontent.com/u/21107031?s=72&u=b81fd781e1e5ccced7bd33f666e417d248dd0f12&v=4" width="24" alt="Avatar of condef5"> condef5
@@ -4124,7 +4137,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>102</td>
 	</tr>
 	<tr>
-		<td>310</td>
+		<td>311</td>
 		<td>
 			<a href="https://github.com/edwinrhc">
 				<img src="https://avatars.githubusercontent.com/u/33665660?s=72&u=525115abb864b685bd955f5d7049968d4aaecde2&v=4" width="24" alt="Avatar of edwinrhc"> edwinrhc
@@ -4137,7 +4150,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>102</td>
 	</tr>
 	<tr>
-		<td>311</td>
+		<td>312</td>
 		<td>
 			<a href="https://github.com/julionav">
 				<img src="https://avatars.githubusercontent.com/u/45607850?s=72&u=196e1d09f416a96ca449a8ac8dd8a55b12422acc&v=4" width="24" alt="Avatar of julionav"> julionav
@@ -4150,7 +4163,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>102</td>
 	</tr>
 	<tr>
-		<td>312</td>
+		<td>313</td>
 		<td>
 			<a href="https://github.com/Mr20DL">
 				<img src="https://avatars.githubusercontent.com/u/133035110?s=72&u=d59d917b4424756c8542f56a44a9d33d495590b8&v=4" width="24" alt="Avatar of Mr20DL"> Mr20DL
@@ -4163,7 +4176,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>102</td>
 	</tr>
 	<tr>
-		<td>313</td>
+		<td>314</td>
 		<td>
 			<a href="https://github.com/shinnmar">
 				<img src="https://avatars.githubusercontent.com/u/65095938?s=72&u=0041ce5b550dbb886943c0b0af03741faee66e71&v=4" width="24" alt="Avatar of shinnmar"> shinnmar
@@ -4176,7 +4189,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>101</td>
 	</tr>
 	<tr>
-		<td>314</td>
+		<td>315</td>
 		<td>
 			<a href="https://github.com/caguerra">
 				<img src="https://avatars.githubusercontent.com/u/13904546?s=72&u=c707be412fc6a135e3bbb35299603cf1fd98ba1c&v=4" width="24" alt="Avatar of caguerra"> caguerra
@@ -4189,7 +4202,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>101</td>
 	</tr>
 	<tr>
-		<td>315</td>
+		<td>316</td>
 		<td>
 			<a href="https://github.com/eporroa">
 				<img src="https://avatars.githubusercontent.com/u/205025?s=72&u=f3799423b5355abc3f37f0381d479cb91c1c0836&v=4" width="24" alt="Avatar of eporroa"> eporroa
@@ -4202,7 +4215,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>100</td>
 	</tr>
 	<tr>
-		<td>316</td>
+		<td>317</td>
 		<td>
 			<a href="https://github.com/ojitoslanda">
 				<img src="https://avatars.githubusercontent.com/u/44986617?s=72&u=5cf7ffd778e761598788907c9fda02d06ee73fd7&v=4" width="24" alt="Avatar of ojitoslanda"> ojitoslanda
@@ -4215,7 +4228,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>99</td>
 	</tr>
 	<tr>
-		<td>317</td>
+		<td>318</td>
 		<td>
 			<a href="https://github.com/dortizp">
 				<img src="https://avatars.githubusercontent.com/u/4754285?s=72&u=54d2844f879e23b8aaa267d3c7326e8b71fa76b2&v=4" width="24" alt="Avatar of dortizp"> dortizp
@@ -4228,7 +4241,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>99</td>
 	</tr>
 	<tr>
-		<td>318</td>
+		<td>319</td>
 		<td>
 			<a href="https://github.com/PercyTechX">
 				<img src="https://avatars.githubusercontent.com/u/184793291?s=72&u=4fe7feaf76ce2f6633d1991f9d404d6b9fcc5cd6&v=4" width="24" alt="Avatar of PercyTechX"> PercyTechX
@@ -4241,7 +4254,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>99</td>
 	</tr>
 	<tr>
-		<td>319</td>
+		<td>320</td>
 		<td>
 			<a href="https://github.com/sotopro">
 				<img src="https://avatars.githubusercontent.com/u/18444597?s=72&u=2690f9c927cba4b64a8bd69e345b80d1b68a5264&v=4" width="24" alt="Avatar of sotopro"> sotopro
@@ -4254,7 +4267,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>98</td>
 	</tr>
 	<tr>
-		<td>320</td>
+		<td>321</td>
 		<td>
 			<a href="https://github.com/rrivas-utec">
 				<img src="https://avatars.githubusercontent.com/u/27733631?s=72&v=4" width="24" alt="Avatar of rrivas-utec"> rrivas-utec
@@ -4267,7 +4280,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>98</td>
 	</tr>
 	<tr>
-		<td>321</td>
+		<td>322</td>
 		<td>
 			<a href="https://github.com/HiroForYou">
 				<img src="https://avatars.githubusercontent.com/u/40742491?s=72&u=f8c9c8c0566acab9d4cf4112b13c07cc12588a6a&v=4" width="24" alt="Avatar of HiroForYou"> HiroForYou
@@ -4280,7 +4293,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>98</td>
 	</tr>
 	<tr>
-		<td>322</td>
+		<td>323</td>
 		<td>
 			<a href="https://github.com/BurningAl15">
 				<img src="https://avatars.githubusercontent.com/u/16431855?s=72&u=662bb60a77ef75c5e9a2a4c3b37839ab30cb50c0&v=4" width="24" alt="Avatar of BurningAl15"> BurningAl15
@@ -4293,7 +4306,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>98</td>
 	</tr>
 	<tr>
-		<td>323</td>
+		<td>324</td>
 		<td>
 			<a href="https://github.com/SegundoRP">
 				<img src="https://avatars.githubusercontent.com/u/81438006?s=72&u=a25387e418313790b3129cd5dc177467355a5ce9&v=4" width="24" alt="Avatar of SegundoRP"> SegundoRP
@@ -4306,7 +4319,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>97</td>
 	</tr>
 	<tr>
-		<td>324</td>
+		<td>325</td>
 		<td>
 			<a href="https://github.com/bryanstgarcia">
 				<img src="https://avatars.githubusercontent.com/u/30266134?s=72&u=f7f84deab9fe67a3b2059d929c447f367b3297b3&v=4" width="24" alt="Avatar of bryanstgarcia"> bryanstgarcia
@@ -4317,19 +4330,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td><a href="https://twitter.com/bryandevgarcia">bryandevgarcia</a></td>
 		<td>Lima</td>
 		<td>96</td>
-	</tr>
-	<tr>
-		<td>325</td>
-		<td>
-			<a href="https://github.com/jaime-olivares">
-				<img src="https://avatars.githubusercontent.com/u/6194083?s=72&u=aa712618b81ca827d1fda6b62847ac377a002969&v=4" width="24" alt="Avatar of jaime-olivares"> jaime-olivares
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#jaime-olivares">Copy rank badge</a><br/>
-			Jaime Olivares
-		</td>
-		<td>Efferent, Inc. </td>
-		<td>No Twitter Username</td>
-		<td>Lima, Peru</td>
-		<td>95</td>
 	</tr>
 	<tr>
 		<td>326</td>
@@ -4399,6 +4399,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>331</td>
 		<td>
+			<a href="https://github.com/jesusguzman28">
+				<img src="https://avatars.githubusercontent.com/u/36943127?s=72&u=3d74f4e8cda151c6c335033390f152822890502b&v=4" width="24" alt="Avatar of jesusguzman28"> jesusguzman28
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#jesusguzman28">Copy rank badge</a><br/>
+			Pedro Jesús Guzmán Ramos
+		</td>
+		<td>Tinibot </td>
+		<td><a href="https://twitter.com/pjguzmanr">pjguzmanr</a></td>
+		<td>Coracora, Ayacucho, Perú</td>
+		<td>93</td>
+	</tr>
+	<tr>
+		<td>332</td>
+		<td>
 			<a href="https://github.com/JosephVTX">
 				<img src="https://avatars.githubusercontent.com/u/91026290?s=72&u=d85b53ad8b0efd3375b3d9783236d5a4b87aebdd&v=4" width="24" alt="Avatar of JosephVTX"> JosephVTX
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#JosephVTX">Copy rank badge</a><br/>
@@ -4410,7 +4423,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>93</td>
 	</tr>
 	<tr>
-		<td>332</td>
+		<td>333</td>
 		<td>
 			<a href="https://github.com/alexmarinmendez">
 				<img src="https://avatars.githubusercontent.com/u/77815088?s=72&u=444526a694b86fa178cb02487b9346116629aee3&v=4" width="24" alt="Avatar of alexmarinmendez"> alexmarinmendez
@@ -4423,7 +4436,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>92</td>
 	</tr>
 	<tr>
-		<td>333</td>
+		<td>334</td>
 		<td>
 			<a href="https://github.com/drkdevv1">
 				<img src="https://avatars.githubusercontent.com/u/103902831?s=72&u=001d84fe5d54b6bc85cbcec1e7b1b5b179916ccc&v=4" width="24" alt="Avatar of drkdevv1"> drkdevv1
@@ -4436,7 +4449,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>92</td>
 	</tr>
 	<tr>
-		<td>334</td>
+		<td>335</td>
 		<td>
 			<a href="https://github.com/javier545dev">
 				<img src="https://avatars.githubusercontent.com/u/78241948?s=72&u=11654a200677802b75cca960bc4ad841749e7946&v=4" width="24" alt="Avatar of javier545dev"> javier545dev
@@ -4449,7 +4462,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>92</td>
 	</tr>
 	<tr>
-		<td>335</td>
+		<td>336</td>
 		<td>
 			<a href="https://github.com/llabans">
 				<img src="https://avatars.githubusercontent.com/u/36491876?s=72&u=211ec51404a9b23f158fc1b2d849ed0a9dc764c9&v=4" width="24" alt="Avatar of llabans"> llabans
@@ -4462,7 +4475,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>92</td>
 	</tr>
 	<tr>
-		<td>336</td>
+		<td>337</td>
 		<td>
 			<a href="https://github.com/cgrojasr">
 				<img src="https://avatars.githubusercontent.com/u/4669853?s=72&u=4659e3dda1c9d9759203678dc93a017f83c0ebb0&v=4" width="24" alt="Avatar of cgrojasr"> cgrojasr
@@ -4472,19 +4485,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Upc </td>
 		<td>No Twitter Username</td>
 		<td>Lima</td>
-		<td>92</td>
-	</tr>
-	<tr>
-		<td>337</td>
-		<td>
-			<a href="https://github.com/jesusguzman28">
-				<img src="https://avatars.githubusercontent.com/u/36943127?s=72&u=3d74f4e8cda151c6c335033390f152822890502b&v=4" width="24" alt="Avatar of jesusguzman28"> jesusguzman28
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#jesusguzman28">Copy rank badge</a><br/>
-			Pedro Jesús Guzmán Ramos
-		</td>
-		<td>Tinibot </td>
-		<td><a href="https://twitter.com/pjguzmanr">pjguzmanr</a></td>
-		<td>Coracora, Ayacucho, Perú</td>
 		<td>92</td>
 	</tr>
 	<tr>
@@ -4672,6 +4672,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>352</td>
 		<td>
+			<a href="https://github.com/dr4gon123">
+				<img src="https://avatars.githubusercontent.com/u/47488630?s=72&u=6e4f7ee8b083d6a30a164afc189e6d995db64340&v=4" width="24" alt="Avatar of dr4gon123"> dr4gon123
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#dr4gon123">Copy rank badge</a><br/>
+			Manuel Montes de Oca
+		</td>
+		<td>Supra </td>
+		<td><a href="https://twitter.com/ManuelMontesdO">ManuelMontesdO</a></td>
+		<td>Lima, Perú</td>
+		<td>83</td>
+	</tr>
+	<tr>
+		<td>353</td>
+		<td>
 			<a href="https://github.com/jsatch">
 				<img src="https://avatars.githubusercontent.com/u/4576991?s=72&v=4" width="24" alt="Avatar of jsatch"> jsatch
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#jsatch">Copy rank badge</a><br/>
@@ -4683,7 +4696,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>82</td>
 	</tr>
 	<tr>
-		<td>353</td>
+		<td>354</td>
 		<td>
 			<a href="https://github.com/lvaldivia">
 				<img src="https://avatars.githubusercontent.com/u/3209183?s=72&u=495158239c8cc72bc376b6b5e920cea33d0a8829&v=4" width="24" alt="Avatar of lvaldivia"> lvaldivia
@@ -4696,7 +4709,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>81</td>
 	</tr>
 	<tr>
-		<td>354</td>
+		<td>355</td>
 		<td>
 			<a href="https://github.com/jjdelc">
 				<img src="https://avatars.githubusercontent.com/u/59393?s=72&v=4" width="24" alt="Avatar of jjdelc"> jjdelc
@@ -4709,7 +4722,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>81</td>
 	</tr>
 	<tr>
-		<td>355</td>
+		<td>356</td>
 		<td>
 			<a href="https://github.com/DominikMendoza">
 				<img src="https://avatars.githubusercontent.com/u/89035970?s=72&u=5cbe76a5b6078eb840538085c0dfb2361d5afa85&v=4" width="24" alt="Avatar of DominikMendoza"> DominikMendoza
@@ -4722,7 +4735,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>81</td>
 	</tr>
 	<tr>
-		<td>356</td>
+		<td>357</td>
 		<td>
 			<a href="https://github.com/FranciscoAscue">
 				<img src="https://avatars.githubusercontent.com/u/57104899?s=72&u=0de7d20b17456c90f9a31683abf1dda0f70ee5ff&v=4" width="24" alt="Avatar of FranciscoAscue"> FranciscoAscue
@@ -4735,7 +4748,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>81</td>
 	</tr>
 	<tr>
-		<td>357</td>
+		<td>358</td>
 		<td>
 			<a href="https://github.com/yusshu">
 				<img src="https://avatars.githubusercontent.com/u/45738853?s=72&u=716b1fff0ae668803f4b5664f4cb84e7429ca12b&v=4" width="24" alt="Avatar of yusshu"> yusshu
@@ -4748,33 +4761,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>80</td>
 	</tr>
 	<tr>
-		<td>358</td>
-		<td>
-			<a href="https://github.com/dr4gon123">
-				<img src="https://avatars.githubusercontent.com/u/47488630?s=72&u=6e4f7ee8b083d6a30a164afc189e6d995db64340&v=4" width="24" alt="Avatar of dr4gon123"> dr4gon123
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#dr4gon123">Copy rank badge</a><br/>
-			Manuel Montes de Oca
-		</td>
-		<td>Supra </td>
-		<td><a href="https://twitter.com/ManuelMontesdO">ManuelMontesdO</a></td>
-		<td>Lima, Perú</td>
-		<td>80</td>
-	</tr>
-	<tr>
 		<td>359</td>
-		<td>
-			<a href="https://github.com/miguelcotrinaia">
-				<img src="https://avatars.githubusercontent.com/u/6079251?s=72&u=a806495afc08377eb50b5b3ff52c39a4ee5fe65f&v=4" width="24" alt="Avatar of miguelcotrinaia"> miguelcotrinaia
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#miguelcotrinaia">Copy rank badge</a><br/>
-			Miguel Angel Cotrina Espinoza
-		</td>
-		<td>Arkanyai </td>
-		<td>No Twitter Username</td>
-		<td>Lima, Peru</td>
-		<td>79</td>
-	</tr>
-	<tr>
-		<td>360</td>
 		<td>
 			<a href="https://github.com/leonardo-alegria">
 				<img src="https://avatars.githubusercontent.com/u/354631530?s=72&u=38a5fdc865706b614ff30740d195b4b594a9a176&v=4" width="24" alt="Avatar of leonardo-alegria"> leonardo-alegria
@@ -4784,6 +4771,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Nanani Languages </td>
 		<td>No Twitter Username</td>
 		<td>Peru</td>
+		<td>80</td>
+	</tr>
+	<tr>
+		<td>360</td>
+		<td>
+			<a href="https://github.com/miguelcotrinaia">
+				<img src="https://avatars.githubusercontent.com/u/6079251?s=72&u=a806495afc08377eb50b5b3ff52c39a4ee5fe65f&v=4" width="24" alt="Avatar of miguelcotrinaia"> miguelcotrinaia
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#miguelcotrinaia">Copy rank badge</a><br/>
+			Miguel Angel Cotrina Espinoza
+		</td>
+		<td>Arkanyai </td>
+		<td>No Twitter Username</td>
+		<td>Lima, Peru</td>
 		<td>79</td>
 	</tr>
 	<tr>
@@ -4802,19 +4802,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>362</td>
 		<td>
-			<a href="https://github.com/donycisne">
-				<img src="https://avatars.githubusercontent.com/u/20516943?s=72&u=f02f62fb259b37f8110c04b43d63ab3d74c0acb7&v=4" width="24" alt="Avatar of donycisne"> donycisne
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#donycisne">Copy rank badge</a><br/>
-			Dony Cisneros
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/donycisne">donycisne</a></td>
-		<td>Lima, Peru</td>
-		<td>77</td>
-	</tr>
-	<tr>
-		<td>363</td>
-		<td>
 			<a href="https://github.com/javsan77">
 				<img src="https://avatars.githubusercontent.com/u/1541854?s=72&u=a1c398b0693b1286a615675b08de89efed7a813d&v=4" width="24" alt="Avatar of javsan77"> javsan77
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#javsan77">Copy rank badge</a><br/>
@@ -4823,6 +4810,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Peru</td>
+		<td>77</td>
+	</tr>
+	<tr>
+		<td>363</td>
+		<td>
+			<a href="https://github.com/donycisne">
+				<img src="https://avatars.githubusercontent.com/u/20516943?s=72&u=f02f62fb259b37f8110c04b43d63ab3d74c0acb7&v=4" width="24" alt="Avatar of donycisne"> donycisne
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#donycisne">Copy rank badge</a><br/>
+			Dony Cisneros
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/donycisne">donycisne</a></td>
+		<td>Lima, Peru</td>
 		<td>77</td>
 	</tr>
 	<tr>
@@ -5075,6 +5075,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>383</td>
 		<td>
+			<a href="https://github.com/dfloresgonz">
+				<img src="https://avatars.githubusercontent.com/u/17581509?s=72&u=ef7b0697af1e319c776ee59b98ad82906db011db&v=4" width="24" alt="Avatar of dfloresgonz"> dfloresgonz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#dfloresgonz">Copy rank badge</a><br/>
+			Diego RFG
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lima, Peru</td>
+		<td>70</td>
+	</tr>
+	<tr>
+		<td>384</td>
+		<td>
 			<a href="https://github.com/PuercoPop">
 				<img src="https://avatars.githubusercontent.com/u/387111?s=72&u=b3f531e6ae652716a03990bad5f2a2337e5e83c7&v=4" width="24" alt="Avatar of PuercoPop"> PuercoPop
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#PuercoPop">Copy rank badge</a><br/>
@@ -5086,7 +5099,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>69</td>
 	</tr>
 	<tr>
-		<td>384</td>
+		<td>385</td>
 		<td>
 			<a href="https://github.com/PatrickZurita">
 				<img src="https://avatars.githubusercontent.com/u/71539616?s=72&u=137e347f4b1695adf721e7fc2ba157dc89871a52&v=4" width="24" alt="Avatar of PatrickZurita"> PatrickZurita
@@ -5099,7 +5112,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>69</td>
 	</tr>
 	<tr>
-		<td>385</td>
+		<td>386</td>
 		<td>
 			<a href="https://github.com/paulsaenzsucre">
 				<img src="https://avatars.githubusercontent.com/u/10566417?s=72&u=a72ad6939e5201608f29533a60753949fbc61fbd&v=4" width="24" alt="Avatar of paulsaenzsucre"> paulsaenzsucre
@@ -5112,7 +5125,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>68</td>
 	</tr>
 	<tr>
-		<td>386</td>
+		<td>387</td>
 		<td>
 			<a href="https://github.com/puentesarrin">
 				<img src="https://avatars.githubusercontent.com/u/321499?s=72&v=4" width="24" alt="Avatar of puentesarrin"> puentesarrin
@@ -5122,19 +5135,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Peru</td>
-		<td>68</td>
-	</tr>
-	<tr>
-		<td>387</td>
-		<td>
-			<a href="https://github.com/dfloresgonz">
-				<img src="https://avatars.githubusercontent.com/u/17581509?s=72&u=ef7b0697af1e319c776ee59b98ad82906db011db&v=4" width="24" alt="Avatar of dfloresgonz"> dfloresgonz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#dfloresgonz">Copy rank badge</a><br/>
-			Diego RFG
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lima, Peru</td>
 		<td>68</td>
 	</tr>
 	<tr>
@@ -5192,6 +5192,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>392</td>
 		<td>
+			<a href="https://github.com/MrElmo3">
+				<img src="https://avatars.githubusercontent.com/u/89310317?s=72&u=0558ff8a07dfebc4ab112a16f39035d5c436f68f&v=4" width="24" alt="Avatar of MrElmo3"> MrElmo3
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#MrElmo3">Copy rank badge</a><br/>
+			Max
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Peru</td>
+		<td>66</td>
+	</tr>
+	<tr>
+		<td>393</td>
+		<td>
 			<a href="https://github.com/hllauca">
 				<img src="https://avatars.githubusercontent.com/u/9383944?s=72&u=58e9d75b501ec66c74ef36c39a50a81056b043bc&v=4" width="24" alt="Avatar of hllauca"> hllauca
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#hllauca">Copy rank badge</a><br/>
@@ -5203,7 +5216,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>65</td>
 	</tr>
 	<tr>
-		<td>393</td>
+		<td>394</td>
 		<td>
 			<a href="https://github.com/cesarqb">
 				<img src="https://avatars.githubusercontent.com/u/59464323?s=72&u=53bbd1460bbe595df089316578fca430fbb8c128&v=4" width="24" alt="Avatar of cesarqb"> cesarqb
@@ -5216,7 +5229,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>65</td>
 	</tr>
 	<tr>
-		<td>394</td>
+		<td>395</td>
 		<td>
 			<a href="https://github.com/claudiamp">
 				<img src="https://avatars.githubusercontent.com/u/3309145?s=72&u=74740c4ad74431bf763183564992d5a0acc3cde1&v=4" width="24" alt="Avatar of claudiamp"> claudiamp
@@ -5229,7 +5242,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>65</td>
 	</tr>
 	<tr>
-		<td>395</td>
+		<td>396</td>
 		<td>
 			<a href="https://github.com/diegotc86">
 				<img src="https://avatars.githubusercontent.com/u/23508800?s=72&u=a68dcd2b2328674bdf51cd27821396a71fcf305a&v=4" width="24" alt="Avatar of diegotc86"> diegotc86
@@ -5242,7 +5255,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>64</td>
 	</tr>
 	<tr>
-		<td>396</td>
+		<td>397</td>
 		<td>
 			<a href="https://github.com/ivanbadthings">
 				<img src="https://avatars.githubusercontent.com/u/193108420?s=72&u=89b6ed93085006829bcca034b4fd328ac246f200&v=4" width="24" alt="Avatar of ivanbadthings"> ivanbadthings
@@ -5255,7 +5268,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>64</td>
 	</tr>
 	<tr>
-		<td>397</td>
+		<td>398</td>
 		<td>
 			<a href="https://github.com/And0re">
 				<img src="https://avatars.githubusercontent.com/u/27875951?s=72&u=dad3644aa5a2cc7e123729616c3746b35de522a9&v=4" width="24" alt="Avatar of And0re"> And0re
@@ -5268,7 +5281,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>63</td>
 	</tr>
 	<tr>
-		<td>398</td>
+		<td>399</td>
 		<td>
 			<a href="https://github.com/TerryCM">
 				<img src="https://avatars.githubusercontent.com/u/33166112?s=72&u=5bc594052347bfdf5e889e0016217ac016ca43d2&v=4" width="24" alt="Avatar of TerryCM"> TerryCM
@@ -5281,7 +5294,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>63</td>
 	</tr>
 	<tr>
-		<td>399</td>
+		<td>400</td>
 		<td>
 			<a href="https://github.com/fernandoflorez">
 				<img src="https://avatars.githubusercontent.com/u/50845?s=72&v=4" width="24" alt="Avatar of fernandoflorez"> fernandoflorez
@@ -5294,7 +5307,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>63</td>
 	</tr>
 	<tr>
-		<td>400</td>
+		<td>401</td>
 		<td>
 			<a href="https://github.com/kusillus">
 				<img src="https://avatars.githubusercontent.com/u/2395750?s=72&u=c9fb98e152b9f5c92987762be0cb9772cfa90ab1&v=4" width="24" alt="Avatar of kusillus"> kusillus
@@ -5307,7 +5320,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>62</td>
 	</tr>
 	<tr>
-		<td>401</td>
+		<td>402</td>
 		<td>
 			<a href="https://github.com/rmfranciacastillo">
 				<img src="https://avatars.githubusercontent.com/u/6486733?s=72&u=670b777488d318f854c1c606b91eb306dc920d37&v=4" width="24" alt="Avatar of rmfranciacastillo"> rmfranciacastillo
@@ -5320,7 +5333,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>62</td>
 	</tr>
 	<tr>
-		<td>402</td>
+		<td>403</td>
 		<td>
 			<a href="https://github.com/jmoralesv">
 				<img src="https://avatars.githubusercontent.com/u/2235876?s=72&u=708f0d799109d6766436daeb3bebbc31c9f9530b&v=4" width="24" alt="Avatar of jmoralesv"> jmoralesv
@@ -5333,7 +5346,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>62</td>
 	</tr>
 	<tr>
-		<td>403</td>
+		<td>404</td>
 		<td>
 			<a href="https://github.com/lothesito">
 				<img src="https://avatars.githubusercontent.com/u/74989561?s=72&u=9b956c8528e7b5b45db93cf71e8cf16df6d7dfa0&v=4" width="24" alt="Avatar of lothesito"> lothesito
@@ -5346,7 +5359,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>62</td>
 	</tr>
 	<tr>
-		<td>404</td>
+		<td>405</td>
 		<td>
 			<a href="https://github.com/Misash">
 				<img src="https://avatars.githubusercontent.com/u/70419764?s=72&u=ad947325787613e4776cf10b18b0a951b367e485&v=4" width="24" alt="Avatar of Misash"> Misash
@@ -5359,7 +5372,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>62</td>
 	</tr>
 	<tr>
-		<td>405</td>
+		<td>406</td>
 		<td>
 			<a href="https://github.com/joaquingx">
 				<img src="https://avatars.githubusercontent.com/u/7599855?s=72&u=36574a4dda5ff18d54ddd9109b0fc06f2a640dfd&v=4" width="24" alt="Avatar of joaquingx"> joaquingx
@@ -5372,7 +5385,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>61</td>
 	</tr>
 	<tr>
-		<td>406</td>
+		<td>407</td>
 		<td>
 			<a href="https://github.com/jchavezlavalle">
 				<img src="https://avatars.githubusercontent.com/u/2277700?s=72&u=49ba6eaf969c6ef8dd90db9edb15ff7e1ac33cd2&v=4" width="24" alt="Avatar of jchavezlavalle"> jchavezlavalle
@@ -5385,7 +5398,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>60</td>
 	</tr>
 	<tr>
-		<td>407</td>
+		<td>408</td>
 		<td>
 			<a href="https://github.com/cesjam7">
 				<img src="https://avatars.githubusercontent.com/u/4822841?s=72&u=2f07edb2b8dcb273e1b1f15c2b8de5077efd66cc&v=4" width="24" alt="Avatar of cesjam7"> cesjam7
@@ -5398,7 +5411,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>60</td>
 	</tr>
 	<tr>
-		<td>408</td>
+		<td>409</td>
 		<td>
 			<a href="https://github.com/JuanAlva">
 				<img src="https://avatars.githubusercontent.com/u/73912276?s=72&v=4" width="24" alt="Avatar of JuanAlva"> JuanAlva
@@ -5411,7 +5424,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>59</td>
 	</tr>
 	<tr>
-		<td>409</td>
+		<td>410</td>
 		<td>
 			<a href="https://github.com/danieljfar">
 				<img src="https://avatars.githubusercontent.com/u/68025736?s=72&u=3dfc7b9a9b2ad8320c677f0da91685bd7ba013fa&v=4" width="24" alt="Avatar of danieljfar"> danieljfar
@@ -5424,7 +5437,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>59</td>
 	</tr>
 	<tr>
-		<td>410</td>
+		<td>411</td>
 		<td>
 			<a href="https://github.com/jamesnoria">
 				<img src="https://avatars.githubusercontent.com/u/63079321?s=72&u=cf108414f0d1aafff97d09d15f18305703c8b97d&v=4" width="24" alt="Avatar of jamesnoria"> jamesnoria
@@ -5437,7 +5450,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>57</td>
 	</tr>
 	<tr>
-		<td>411</td>
+		<td>412</td>
 		<td>
 			<a href="https://github.com/JesusAtao96">
 				<img src="https://avatars.githubusercontent.com/u/9274549?s=72&u=1baf528cfd9675229cebcec01a254dabce8b018f&v=4" width="24" alt="Avatar of JesusAtao96"> JesusAtao96
@@ -5450,7 +5463,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>57</td>
 	</tr>
 	<tr>
-		<td>412</td>
+		<td>413</td>
 		<td>
 			<a href="https://github.com/dreyna">
 				<img src="https://avatars.githubusercontent.com/u/3770302?s=72&u=18267ab89b400ee3ec7a660f4ede7f156626ce00&v=4" width="24" alt="Avatar of dreyna"> dreyna
@@ -5463,7 +5476,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>55</td>
 	</tr>
 	<tr>
-		<td>413</td>
+		<td>414</td>
 		<td>
 			<a href="https://github.com/albert1t0">
 				<img src="https://avatars.githubusercontent.com/u/445838?s=72&u=89810854a607bb2a1d562693e8276bf75222b32e&v=4" width="24" alt="Avatar of albert1t0"> albert1t0
@@ -5476,10 +5489,10 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>55</td>
 	</tr>
 	<tr>
-		<td>414</td>
+		<td>415</td>
 		<td>
 			<a href="https://github.com/jhonrolyol">
-				<img src="https://avatars.githubusercontent.com/u/92251336?s=72&u=37d687d7d62f6f784340070cc70e025bb4086377&v=4" width="24" alt="Avatar of jhonrolyol"> jhonrolyol
+				<img src="https://avatars.githubusercontent.com/u/92251336?s=72&u=43c092fa1edb98eb800a5f90a5def0b6d87e6d4f&v=4" width="24" alt="Avatar of jhonrolyol"> jhonrolyol
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#jhonrolyol">Copy rank badge</a><br/>
 			Jhon Roly 
 		</td>
@@ -5489,7 +5502,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>54</td>
 	</tr>
 	<tr>
-		<td>415</td>
+		<td>416</td>
 		<td>
 			<a href="https://github.com/NellyCN">
 				<img src="https://avatars.githubusercontent.com/u/118828236?s=72&u=80c2945a49ed81db746289a1753bb1e5aae86f9b&v=4" width="24" alt="Avatar of NellyCN"> NellyCN
@@ -5499,19 +5512,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Laboratoria/ntt Data </td>
 		<td>No Twitter Username</td>
 		<td>Lima-Perú</td>
-		<td>54</td>
-	</tr>
-	<tr>
-		<td>416</td>
-		<td>
-			<a href="https://github.com/MrElmo3">
-				<img src="https://avatars.githubusercontent.com/u/89310317?s=72&u=0558ff8a07dfebc4ab112a16f39035d5c436f68f&v=4" width="24" alt="Avatar of MrElmo3"> MrElmo3
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#MrElmo3">Copy rank badge</a><br/>
-			Max
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Peru</td>
 		<td>54</td>
 	</tr>
 	<tr>
@@ -5647,6 +5647,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>427</td>
 		<td>
+			<a href="https://github.com/josersosa">
+				<img src="https://avatars.githubusercontent.com/u/9718222?s=72&u=0769b1e3930e71400881c5c95b04e365c9df6f25&v=4" width="24" alt="Avatar of josersosa"> josersosa
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#josersosa">Copy rank badge</a><br/>
+			José R Sosa
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/josersosab">josersosab</a></td>
+		<td>Lima/Perú</td>
+		<td>49</td>
+	</tr>
+	<tr>
+		<td>428</td>
+		<td>
 			<a href="https://github.com/FranH20">
 				<img src="https://avatars.githubusercontent.com/u/54047442?s=72&u=743a0274e9eb7efab735ed2d5c073c1733f5423f&v=4" width="24" alt="Avatar of FranH20"> FranH20
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#FranH20">Copy rank badge</a><br/>
@@ -5658,7 +5671,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>49</td>
 	</tr>
 	<tr>
-		<td>428</td>
+		<td>429</td>
 		<td>
 			<a href="https://github.com/jriverox">
 				<img src="https://avatars.githubusercontent.com/u/3631697?s=72&u=7d7fd789f3e2e212de10c601997fcae4d2048a8e&v=4" width="24" alt="Avatar of jriverox"> jriverox
@@ -5669,19 +5682,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td><a href="https://twitter.com/jriverox">jriverox</a></td>
 		<td>Lima, Peru</td>
 		<td>49</td>
-	</tr>
-	<tr>
-		<td>429</td>
-		<td>
-			<a href="https://github.com/josersosa">
-				<img src="https://avatars.githubusercontent.com/u/9718222?s=72&u=0769b1e3930e71400881c5c95b04e365c9df6f25&v=4" width="24" alt="Avatar of josersosa"> josersosa
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#josersosa">Copy rank badge</a><br/>
-			José R Sosa
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/josersosab">josersosab</a></td>
-		<td>Lima/Perú</td>
-		<td>48</td>
 	</tr>
 	<tr>
 		<td>430</td>
@@ -6193,6 +6193,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>469</td>
 		<td>
+			<a href="https://github.com/renxzen">
+				<img src="https://avatars.githubusercontent.com/u/13023797?s=72&u=dea1d02d97e0e05020c867d05226833422e416a2&v=4" width="24" alt="Avatar of renxzen"> renxzen
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#renxzen">Copy rank badge</a><br/>
+			renxzen
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lima, Perú</td>
+		<td>36</td>
+	</tr>
+	<tr>
+		<td>470</td>
+		<td>
 			<a href="https://github.com/Andu15">
 				<img src="https://avatars.githubusercontent.com/u/84985370?s=72&u=5b049eb9df9d5e52133661bba50eb2e9c2b4f3ac&v=4" width="24" alt="Avatar of Andu15"> Andu15
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#Andu15">Copy rank badge</a><br/>
@@ -6204,7 +6217,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>36</td>
 	</tr>
 	<tr>
-		<td>470</td>
+		<td>471</td>
 		<td>
 			<a href="https://github.com/juansalinasponce">
 				<img src="https://avatars.githubusercontent.com/u/24494778?s=72&u=fa7ab26eebfda5cffc15dfcd8170e5db7dea66dd&v=4" width="24" alt="Avatar of juansalinasponce"> juansalinasponce
@@ -6217,7 +6230,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>36</td>
 	</tr>
 	<tr>
-		<td>471</td>
+		<td>472</td>
 		<td>
 			<a href="https://github.com/jardix22">
 				<img src="https://avatars.githubusercontent.com/u/1317294?s=72&u=d55a70d02e0557e92a74cca1280cae08ed0f3617&v=4" width="24" alt="Avatar of jardix22"> jardix22
@@ -6230,7 +6243,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>36</td>
 	</tr>
 	<tr>
-		<td>472</td>
+		<td>473</td>
 		<td>
 			<a href="https://github.com/aragonc">
 				<img src="https://avatars.githubusercontent.com/u/2940509?s=72&u=bba74999a2ab50fb243768591a1f957509d76367&v=4" width="24" alt="Avatar of aragonc"> aragonc
@@ -6243,7 +6256,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>35</td>
 	</tr>
 	<tr>
-		<td>473</td>
+		<td>474</td>
 		<td>
 			<a href="https://github.com/oscar-ramos">
 				<img src="https://avatars.githubusercontent.com/u/15218582?s=72&v=4" width="24" alt="Avatar of oscar-ramos"> oscar-ramos
@@ -6256,7 +6269,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>35</td>
 	</tr>
 	<tr>
-		<td>474</td>
+		<td>475</td>
 		<td>
 			<a href="https://github.com/FraGoTe">
 				<img src="https://avatars.githubusercontent.com/u/1095778?s=72&u=c9ecf6a449e5667468e2ddab504c338431f953cc&v=4" width="24" alt="Avatar of FraGoTe"> FraGoTe
@@ -6269,7 +6282,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>34</td>
 	</tr>
 	<tr>
-		<td>475</td>
+		<td>476</td>
 		<td>
 			<a href="https://github.com/Nic0Su4">
 				<img src="https://avatars.githubusercontent.com/u/103394814?s=72&v=4" width="24" alt="Avatar of Nic0Su4"> Nic0Su4
@@ -6282,7 +6295,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>34</td>
 	</tr>
 	<tr>
-		<td>476</td>
+		<td>477</td>
 		<td>
 			<a href="https://github.com/PeterTXS09">
 				<img src="https://avatars.githubusercontent.com/u/43070511?s=72&u=48f8704a9f7ea942dce2278f767668a7b7871467&v=4" width="24" alt="Avatar of PeterTXS09"> PeterTXS09
@@ -6295,7 +6308,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>34</td>
 	</tr>
 	<tr>
-		<td>477</td>
+		<td>478</td>
 		<td>
 			<a href="https://github.com/ghondar">
 				<img src="https://avatars.githubusercontent.com/u/6628637?s=72&u=ba8cdabd4be5ba22e9ca91040da2d7033c1f3312&v=4" width="24" alt="Avatar of ghondar"> ghondar
@@ -6308,7 +6321,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>33</td>
 	</tr>
 	<tr>
-		<td>478</td>
+		<td>479</td>
 		<td>
 			<a href="https://github.com/matiskay">
 				<img src="https://avatars.githubusercontent.com/u/203321?s=72&u=85257174d26fa86a8ac9d2ba1b9bf7c0e94abd63&v=4" width="24" alt="Avatar of matiskay"> matiskay
@@ -6318,19 +6331,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Arequipa, Perú</td>
-		<td>33</td>
-	</tr>
-	<tr>
-		<td>479</td>
-		<td>
-			<a href="https://github.com/renxzen">
-				<img src="https://avatars.githubusercontent.com/u/13023797?s=72&u=dea1d02d97e0e05020c867d05226833422e416a2&v=4" width="24" alt="Avatar of renxzen"> renxzen
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#renxzen">Copy rank badge</a><br/>
-			renxzen
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lima, Perú</td>
 		<td>33</td>
 	</tr>
 	<tr>
@@ -8312,19 +8312,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>632</td>
 		<td>
-			<a href="https://github.com/jcyber2017">
-				<img src="https://avatars.githubusercontent.com/u/34288773?s=72&u=6c4b938b6ebe0ca8c6c4b454e938f55d66ccb6cc&v=4" width="24" alt="Avatar of jcyber2017"> jcyber2017
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#jcyber2017">Copy rank badge</a><br/>
-			Juan C Rodriguez Salas
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lima, Peru</td>
-		<td>8</td>
-	</tr>
-	<tr>
-		<td>633</td>
-		<td>
 			<a href="https://github.com/JosueP0721">
 				<img src="https://avatars.githubusercontent.com/u/115521291?s=72&u=ca0fd0daf4bbd18ff1fb11af5a0d824baaf30f77&v=4" width="24" alt="Avatar of JosueP0721"> JosueP0721
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#JosueP0721">Copy rank badge</a><br/>
@@ -8333,6 +8320,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>@yavendio  </td>
 		<td><a href="https://twitter.com/Josuepalvh">Josuepalvh</a></td>
 		<td>Trujillo, Peru</td>
+		<td>8</td>
+	</tr>
+	<tr>
+		<td>633</td>
+		<td>
+			<a href="https://github.com/jcyber2017">
+				<img src="https://avatars.githubusercontent.com/u/34288773?s=72&u=6c4b938b6ebe0ca8c6c4b454e938f55d66ccb6cc&v=4" width="24" alt="Avatar of jcyber2017"> jcyber2017
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#jcyber2017">Copy rank badge</a><br/>
+			Juan C Rodriguez Salas
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lima, Peru</td>
 		<td>8</td>
 	</tr>
 	<tr>
@@ -8845,19 +8845,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>673</td>
 		<td>
-			<a href="https://github.com/Alessandrito123">
-				<img src="https://avatars.githubusercontent.com/u/76448048?s=72&u=9bb2beb22f60c54d9c4764c44100a5a62adcae83&v=4" width="24" alt="Avatar of Alessandrito123"> Alessandrito123
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#Alessandrito123">Copy rank badge</a><br/>
-			Alessandrito123
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Peru</td>
-		<td>4</td>
-	</tr>
-	<tr>
-		<td>674</td>
-		<td>
 			<a href="https://github.com/AlonsoPaulino">
 				<img src="https://avatars.githubusercontent.com/u/7761709?s=72&u=ab9c6ff80585bab402408f4c07ac04e942222b4f&v=4" width="24" alt="Avatar of AlonsoPaulino"> AlonsoPaulino
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#AlonsoPaulino">Copy rank badge</a><br/>
@@ -8866,6 +8853,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Meta </td>
 		<td><a href="https://twitter.com/AlonsoPaulino10">AlonsoPaulino10</a></td>
 		<td>Lima, Perú</td>
+		<td>4</td>
+	</tr>
+	<tr>
+		<td>674</td>
+		<td>
+			<a href="https://github.com/Alessandrito123">
+				<img src="https://avatars.githubusercontent.com/u/76448048?s=72&u=9bb2beb22f60c54d9c4764c44100a5a62adcae83&v=4" width="24" alt="Avatar of Alessandrito123"> Alessandrito123
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#Alessandrito123">Copy rank badge</a><br/>
+			Alessandrito123
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Peru</td>
 		<td>4</td>
 	</tr>
 	<tr>
@@ -8949,6 +8949,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>681</td>
 		<td>
+			<a href="https://github.com/Xpktro">
+				<img src="https://avatars.githubusercontent.com/u/1197235?s=72&u=a9003ff1118e759dd8dfa01c52699893fb38dbb1&v=4" width="24" alt="Avatar of Xpktro"> Xpktro
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#Xpktro">Copy rank badge</a><br/>
+			Moisés Cachay Tello
+		</td>
+		<td>@lima-js </td>
+		<td>No Twitter Username</td>
+		<td>Lima - Perú</td>
+		<td>3</td>
+	</tr>
+	<tr>
+		<td>682</td>
+		<td>
 			<a href="https://github.com/SanAndr3">
 				<img src="https://avatars.githubusercontent.com/u/66394033?s=72&u=b54878d2599938c3a866cfd4eb25ab314bba3af3&v=4" width="24" alt="Avatar of SanAndr3"> SanAndr3
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#SanAndr3">Copy rank badge</a><br/>
@@ -8960,7 +8973,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>682</td>
+		<td>683</td>
 		<td>
 			<a href="https://github.com/vikyale">
 				<img src="https://avatars.githubusercontent.com/u/7488739?s=72&u=3fcc89d5e027cd9f9cf88ce7c213015f647cf0ab&v=4" width="24" alt="Avatar of vikyale"> vikyale
@@ -8973,7 +8986,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>683</td>
+		<td>684</td>
 		<td>
 			<a href="https://github.com/texai">
 				<img src="https://avatars.githubusercontent.com/u/207914?s=72&u=0a243aca1603da268c2b86365f2d2844142c4b3a&v=4" width="24" alt="Avatar of texai"> texai
@@ -8986,7 +8999,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>684</td>
+		<td>685</td>
 		<td>
 			<a href="https://github.com/VivianaGuerraCustodio">
 				<img src="https://avatars.githubusercontent.com/u/60787174?s=72&u=45d75bf52f5d8baf209d4c31bf7706c08cc734c5&v=4" width="24" alt="Avatar of VivianaGuerraCustodio"> VivianaGuerraCustodio
@@ -8999,7 +9012,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>685</td>
+		<td>686</td>
 		<td>
 			<a href="https://github.com/mokuzaru">
 				<img src="https://avatars.githubusercontent.com/u/6625399?s=72&u=043771e471cd59d643a8d621e4aeca12a80d459f&v=4" width="24" alt="Avatar of mokuzaru"> mokuzaru
@@ -9012,7 +9025,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>686</td>
+		<td>687</td>
 		<td>
 			<a href="https://github.com/mig1098">
 				<img src="https://avatars.githubusercontent.com/u/4114998?s=72&u=bde9df1f8c8089789ce960e0b8385568f58b1018&v=4" width="24" alt="Avatar of mig1098"> mig1098
@@ -9025,7 +9038,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>687</td>
+		<td>688</td>
 		<td>
 			<a href="https://github.com/creadormu">
 				<img src="https://avatars.githubusercontent.com/u/215183092?s=72&u=4451250b68211ee9d3b6465cee478f13baa10b62&v=4" width="24" alt="Avatar of creadormu"> creadormu
@@ -9038,7 +9051,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>688</td>
+		<td>689</td>
 		<td>
 			<a href="https://github.com/hunter4466">
 				<img src="https://avatars.githubusercontent.com/u/82614248?s=72&u=178de4241fcdfe1097785f33a79e1620c383c592&v=4" width="24" alt="Avatar of hunter4466"> hunter4466
@@ -9051,7 +9064,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>689</td>
+		<td>690</td>
 		<td>
 			<a href="https://github.com/dwyazzo90">
 				<img src="https://avatars.githubusercontent.com/u/118952873?s=72&u=44f4860a28a6ef99a847427f41ed287b6830c147&v=4" width="24" alt="Avatar of dwyazzo90"> dwyazzo90
@@ -9064,7 +9077,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>690</td>
+		<td>691</td>
 		<td>
 			<a href="https://github.com/TheFabi8A">
 				<img src="https://avatars.githubusercontent.com/u/104035823?s=72&u=b21422b60c15555e1c91ed148978ec8464e0148c&v=4" width="24" alt="Avatar of TheFabi8A"> TheFabi8A
@@ -9077,7 +9090,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>691</td>
+		<td>692</td>
 		<td>
 			<a href="https://github.com/HLena">
 				<img src="https://avatars.githubusercontent.com/u/20654016?s=72&u=74223c979593cd7a397e71540e487d063420f917&v=4" width="24" alt="Avatar of HLena"> HLena
@@ -9090,7 +9103,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>692</td>
+		<td>693</td>
 		<td>
 			<a href="https://github.com/ondoheer">
 				<img src="https://avatars.githubusercontent.com/u/3681300?s=72&v=4" width="24" alt="Avatar of ondoheer"> ondoheer
@@ -9103,7 +9116,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>693</td>
+		<td>694</td>
 		<td>
 			<a href="https://github.com/AngelRodRo">
 				<img src="https://avatars.githubusercontent.com/u/8053607?s=72&u=73fe6409356b617e6204f3380d39494d97142c4a&v=4" width="24" alt="Avatar of AngelRodRo"> AngelRodRo
@@ -9116,7 +9129,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>694</td>
+		<td>695</td>
 		<td>
 			<a href="https://github.com/fernandoprudencio">
 				<img src="https://avatars.githubusercontent.com/u/49989177?s=72&u=0323c039908769c1bf48bbdefe3ca30a7388588c&v=4" width="24" alt="Avatar of fernandoprudencio"> fernandoprudencio
@@ -9129,7 +9142,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>695</td>
+		<td>696</td>
 		<td>
 			<a href="https://github.com/jjmiranda">
 				<img src="https://avatars.githubusercontent.com/u/415878?s=72&v=4" width="24" alt="Avatar of jjmiranda"> jjmiranda
@@ -9142,7 +9155,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>696</td>
+		<td>697</td>
 		<td>
 			<a href="https://github.com/nestorlls">
 				<img src="https://avatars.githubusercontent.com/u/7662759?s=72&u=e0f80cda08a121a35fa31cd0b3013aff7df955a0&v=4" width="24" alt="Avatar of nestorlls"> nestorlls
@@ -9155,7 +9168,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>697</td>
+		<td>698</td>
 		<td>
 			<a href="https://github.com/MrAngelwwev2">
 				<img src="https://avatars.githubusercontent.com/u/44907747?s=72&u=602fc9e0ff36b6f66ad5cadf34fda8d55ae2a1f9&v=4" width="24" alt="Avatar of MrAngelwwev2"> MrAngelwwev2
@@ -9168,7 +9181,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>698</td>
+		<td>699</td>
 		<td>
 			<a href="https://github.com/angelsystem">
 				<img src="https://avatars.githubusercontent.com/u/1112804?s=72&v=4" width="24" alt="Avatar of angelsystem"> angelsystem
@@ -9181,7 +9194,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>699</td>
+		<td>700</td>
 		<td>
 			<a href="https://github.com/naovillaj">
 				<img src="https://avatars.githubusercontent.com/u/25906325?s=72&u=b6ff5dd0f676a10b6010aba8427f4b486393fa91&v=4" width="24" alt="Avatar of naovillaj"> naovillaj
@@ -9194,7 +9207,7 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>700</td>
+		<td>701</td>
 		<td>
 			<a href="https://github.com/geraldmoreno993">
 				<img src="https://avatars.githubusercontent.com/u/171409258?s=72&u=c9522d5e146e83c811b01aee3cac18503137e430&v=4" width="24" alt="Avatar of geraldmoreno993"> geraldmoreno993
@@ -9204,19 +9217,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Universidad Nacional Mayor De<br/>San<br/>Marcos<br/></td>
 		<td>No Twitter Username</td>
 		<td>Lima, Peru</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>701</td>
-		<td>
-			<a href="https://github.com/Xpktro">
-				<img src="https://avatars.githubusercontent.com/u/1197235?s=72&u=a9003ff1118e759dd8dfa01c52699893fb38dbb1&v=4" width="24" alt="Avatar of Xpktro"> Xpktro
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#Xpktro">Copy rank badge</a><br/>
-			Moisés Cachay Tello
-		</td>
-		<td>@lima-js </td>
-		<td>No Twitter Username</td>
-		<td>Lima - Perú</td>
 		<td>2</td>
 	</tr>
 	<tr>
@@ -9625,19 +9625,6 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 	<tr>
 		<td>733</td>
 		<td>
-			<a href="https://github.com/outlierd29">
-				<img src="https://avatars.githubusercontent.com/u/16096671?s=72&u=dfe3d8eed03acac34e4a8e6518ee39beac9e81b6&v=4" width="24" alt="Avatar of outlierd29"> outlierd29
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#outlierd29">Copy rank badge</a><br/>
-			David Ascencios Rondón
-		</td>
-		<td>Bain & Company </td>
-		<td>No Twitter Username</td>
-		<td>Lima. Perú</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>734</td>
-		<td>
 			<a href="https://github.com/davidcarrillo10288">
 				<img src="https://avatars.githubusercontent.com/u/104275645?s=72&u=c5cb2a9382f230eed856da8d6140074442e44e3c&v=4" width="24" alt="Avatar of davidcarrillo10288"> davidcarrillo10288
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#davidcarrillo10288">Copy rank badge</a><br/>
@@ -9646,6 +9633,19 @@ There are `963 users`  in Peru. You need at least `20 followers` to be on this l
 		<td>Freelancer </td>
 		<td><a href="https://twitter.com/davidicc28">davidicc28</a></td>
 		<td>Lima - Perú</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>734</td>
+		<td>
+			<a href="https://github.com/outlierd29">
+				<img src="https://avatars.githubusercontent.com/u/16096671?s=72&u=dfe3d8eed03acac34e4a8e6518ee39beac9e81b6&v=4" width="24" alt="Avatar of outlierd29"> outlierd29
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/peru.md#outlierd29">Copy rank badge</a><br/>
+			David Ascencios Rondón
+		</td>
+		<td>Bain & Company </td>
+		<td>No Twitter Username</td>
+		<td>Lima. Perú</td>
 		<td>1</td>
 	</tr>
 	<tr>
