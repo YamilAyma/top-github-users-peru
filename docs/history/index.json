@@ -8,8 +8,8 @@
     "followers"
   ],
   "daily_window": {
-    "from": "2026-09-29",
-    "through": "2026-12-27",
+    "from": "2026-09-30",
+    "through": "2026-12-28",
     "days": 90
   },
   "series": {
@@ -264,8 +264,8 @@
       },
       {
         "path": "daily/2026-12.json",
-        "bytes": 600264,
-        "snapshots": 22,
+        "bytes": 627516,
+        "snapshots": 23,
         "periods": [
           {
             "period": "2026-12-04",
@@ -397,6 +397,12 @@
             "period": "2026-12-27",
             "date": "2026-12-27",
             "profiles": 963,
+            "closed": true
+          },
+          {
+            "period": "2026-12-28",
+            "date": "2026-12-28",
+            "profiles": 962,
             "closed": false
           }
         ]
@@ -405,7 +411,7 @@
     "monthly": [
       {
         "path": "monthly/2026.json",
-        "bytes": 81739,
+        "bytes": 81704,
         "snapshots": 3,
         "periods": [
           {
@@ -422,8 +428,8 @@
           },
           {
             "period": "2026-12",
-            "date": "2026-12-27",
-            "profiles": 963,
+            "date": "2026-12-28",
+            "profiles": 962,
             "closed": false
           }
         ]
@@ -432,13 +438,13 @@
     "yearly": [
       {
         "path": "yearly/2026.json",
-        "bytes": 27393,
+        "bytes": 27358,
         "snapshots": 1,
         "periods": [
           {
             "period": "2026",
-            "date": "2026-12-27",
-            "profiles": 963,
+            "date": "2026-12-28",
+            "profiles": 962,
             "closed": false
           }
         ]
@@ -446,9 +452,9 @@
     ]
   },
   "latest": {
-    "date": "2026-12-27",
-    "source_commit": "2111fb32eee96f79fa80d0d386250dea646527e5",
-    "source_updated_at": "2026-12-27T05:14:37Z",
-    "profiles": 963
+    "date": "2026-12-28",
+    "source_commit": "74a6e9557b6d72e50705629b23f291bc901ae28a",
+    "source_updated_at": "2026-12-28T05:47:38Z",
+    "profiles": 962
   }
 }
